@@ -1,0 +1,82 @@
+{
+  "activeMode": "PLAY_MODE_SINGLE",
+  "luaPath": "Actor/Quest/WQ70138",
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "talks": [
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 701380101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "questId": 70138,
+      "assetIndex": "15711798581926118130",
+      "priority": 5,
+      "id": 7013801,
+      "beginCond": [
+        {
+          "param": [
+            "7013801",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 1504120615,
+  "descTextMapHash": 2530157198,
+  "id": 70138,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 20374,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20374_69:6302.583,204.326,9492.078,0.000,194.711,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 1,
+      "guideHint": {
+        "type": "QUEST_GUIDE_HINT_QUEST_HOLYSOIL"
+      },
+      "subId": 7013801,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7013801,
+            0
+          ]
+        }
+      ],
+      "mainId": 70138,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7013801",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_CHANGE_MAP_AREA_STATE",
+          "param": [
+            "154",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 2539514612,
+      "finishParent": true
+    }
+  ]
+}

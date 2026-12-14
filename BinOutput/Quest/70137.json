@@ -1,0 +1,113 @@
+{
+  "activeMode": "PLAY_MODE_SINGLE",
+  "luaPath": "Actor/Quest/WQ70137",
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "talks": [
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 701370101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "questId": 70137,
+      "assetIndex": "17015679945321695181",
+      "priority": 5,
+      "id": 7013701,
+      "beginCond": [
+        {
+          "param": [
+            "7013701",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 3663282911,
+  "descTextMapHash": 2815499846,
+  "id": 70137,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 20374,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20374_67:-1852.213,118.646,8703.955]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 4,
+      "guideHint": {
+        "type": "QUEST_GUIDE_HINT_QUEST_HOLYSOIL"
+      },
+      "subId": 7013701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7013701,
+            0
+          ]
+        }
+      ],
+      "mainId": 70137,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7013701",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_CHANGE_MAP_AREA_STATE",
+          "param": [
+            "151",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_CHANGE_MAP_AREA_STATE",
+          "param": [
+            "152",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_CHANGE_MAP_AREA_STATE",
+          "param": [
+            "153",
+            "0"
+          ]
+        }
+      ],
+      "descTextMapHash": 2350345036,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7013702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7013702,
+            0
+          ]
+        }
+      ],
+      "mainId": 70137,
+      "descTextMapHash": 3775810484
+    }
+  ]
+}

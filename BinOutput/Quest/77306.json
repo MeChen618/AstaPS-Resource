@@ -1,0 +1,114 @@
+{
+  "forcePreloadLuaList": [
+    "2839032540575743516"
+  ],
+  "showType": "QUEST_HIDDEN",
+  "luaPath": "Actor/Quest/WQ77306",
+  "type": "WQ",
+  "talks": [
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 773060101,
+      "performCfg": "QuestDialogue/WQ/Snezhnaya_77306/Q7730601",
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77306,
+      "assetIndex": "3679265148371374690",
+      "priority": 5,
+      "questIdleTalk": true,
+      "npcId": [
+        22922
+      ],
+      "param": [
+        "[3_19800:9834.019,-442.441,4202.185,0.000,182.100,0.000]",
+        "[3_20227:9833.513,-442.278,4195.431,0.000,1.710,0.000]"
+      ],
+      "id": 7730601,
+      "beginCond": [
+        {
+          "param": [
+            "7730601",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "titleTextMapHash": 1745814295,
+  "descTextMapHash": 655909510,
+  "id": 77306,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7730601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7724807,
+            3
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_PARENT_QUEST_STATE_EQUAL",
+          "param": [
+            77113,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7730601,
+            0
+          ]
+        }
+      ],
+      "mainId": 77306,
+      "descTextMapHash": 3157611028
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_PARENT_QUEST"
+        }
+      ],
+      "subId": 7730602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7724807,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_VAR_EQUAL",
+          "param": [
+            1,
+            1
+          ]
+        }
+      ],
+      "mainId": 77306,
+      "descTextMapHash": 417586956,
+      "finishParent": true
+    }
+  ],
+  "preloadLuaList": [
+    "6062364213461068359"
+  ]
+}

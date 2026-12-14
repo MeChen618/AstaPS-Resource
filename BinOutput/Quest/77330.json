@@ -1,0 +1,94 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "luaPath": "Actor/Quest/WQ77330",
+  "type": "WQ",
+  "talks": [
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 773303001,
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77330,
+      "assetIndex": "504182900736372345",
+      "priority": 5,
+      "npcId": [
+        23002
+      ],
+      "id": 7733030,
+      "beginCond": [
+        {
+          "param": [
+            "7733001",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "titleTextMapHash": 2358562551,
+  "descTextMapHash": 2928435878,
+  "id": 77330,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7733001,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7733030,
+            0
+          ]
+        },
+        {
+          "param_str": "Q7733001",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77330,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133721110"
+          ]
+        }
+      ],
+      "npcId": [
+        23002
+      ],
+      "descTextMapHash": 2834027020
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7733002,
+      "finishCond": [
+        {
+          "param_str": "Q7733002",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77330,
+      "descTextMapHash": 348510932,
+      "finishParent": true
+    }
+  ]
+}

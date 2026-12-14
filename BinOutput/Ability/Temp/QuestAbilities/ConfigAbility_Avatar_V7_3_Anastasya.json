@@ -1,0 +1,1855 @@
+[
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "abilityName": "Avatar_Anastasya_Monster_Metatron_ExtraBlade",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "CAEBKCLOLHP",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "predicates": [
+            {
+              "$type": "ILMHBGFOAJN",
+              "target": "Target",
+              "configIdArray": [
+                10000149
+              ]
+            }
+          ],
+          "modifierName": "UNIQUE_Avatar_Anastasya_Metatron_GV_Listener"
+        },
+        {
+          "$type": "CAEBKCLOLHP",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "predicates": [
+            {
+              "$type": "ILMHBGFOAJN",
+              "target": "Target",
+              "configIdArray": [
+                10000149
+              ]
+            }
+          ],
+          "modifierName": "UNIQUE_Avatar_Anastasya_Metatron_ExShoot"
+        }
+      ],
+      "modifiers": {
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack01": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "CLGGHKOBBAF",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Avatar_Lady_Bow_Anastasya_Descender_Attack01_Metatron"
+            },
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "default",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_01",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV3",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.019999999552965164,
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "FGADGCECOEJ": 27716,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 41.79999923706055,
+                    "attackType": "Default",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "shakeDir": {
+                      "y": -1
+                    },
+                    "shakeRange": 0.11999999731779099,
+                    "shakeTime": 0.11999999731779099,
+                    "shakeType": "CustomVector",
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 30
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 4,
+                    "z": 30,
+                    "y": 4
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": 1
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": true,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack02": {
+          "AIHECAMKEFK": 0.10000000149011612,
+          "BGPBLBIFCEG": [
+            {
+              "$type": "OAHMJBHGDNI",
+              "enable": true,
+              "globalValueKey": "_ABILITY_Anastasya_Metatron_Descender_Attack02_Count",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "Blank",
+                "Avatar_Anastasya_Monster_Metatron_Descender_Attack02_Damage01",
+                "Avatar_Anastasya_Monster_Metatron_Descender_Attack02_Damage02"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                2.5,
+                3.5
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "onThinkIntervalIsFixedUpdate": true,
+          "onThinkInterval": [
+            {
+              "$type": "AddGlobalValue",
+              "canBeHandledOnRecover": true,
+              "useLimitRange": true,
+              "maxValue": 5,
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Anastasya_Metatron_Descender_Attack02_Count",
+              "doOffStage": true,
+              "value": 1
+            }
+          ],
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "SetGlobalValue",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Anastasya_Metatron_Descender_Attack02_Count",
+              "doOffStage": true
+            }
+          ],
+          "NDJFACCPAGC": [
+            {
+              "$type": "CLGGHKOBBAF",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornBySelf",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "$type": "ConfigDirectionByDefault",
+                  "maxAngle": 180,
+                  "angleOffsetCorrect": {
+                    "x": 60
+                  }
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Avatar_Lady_Bow_Anastasya_Descender_Attack02_Metatron"
+            },
+            {
+              "$type": "SetGlobalValue",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Anastasya_Metatron_Descender_Attack02_Count",
+              "doOffStage": true
+            },
+            {
+              "$type": "TriggerThinkInterval",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack02_02": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "CLGGHKOBBAF",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Avatar_Lady_Bow_Anastasya_Descender_Attack02_02_Metatron"
+            }
+          ],
+          "minus_one": -1
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack02_Damage01": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 1,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "Anastasya_Descender_NormalAttack",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_02",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV2",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.029999999329447746,
+                    "overrideHitImpulse": {
+                      "hitLevel": "Heavy",
+                      "hitImpulseX": 400
+                    },
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attenuationTag": "Anastasya_Descender_NormalAttack",
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "strikeType": "Slash",
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "elementDurability": 25,
+                    "FGADGCECOEJ": 7740,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 21.899999618530273,
+                    "attackType": "Melee",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "shakeDir": {
+                      "x": 1,
+                      "y": 1
+                    },
+                    "shakeRange": 0.23999999463558197,
+                    "shakeTime": 0.11999999731779099,
+                    "shakeType": "CustomVector",
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 30
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 4,
+                    "z": 30,
+                    "y": 8
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": -1,
+                      "z": 1
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": false,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack02_Damage02": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 1,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "default",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_02",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV4",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.029999999329447746,
+                    "overrideHitImpulse": {
+                      "hitLevel": "Heavy",
+                      "hitImpulseX": 400
+                    },
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "FGADGCECOEJ": 29041,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 21.899999618530273,
+                    "attackType": "Default",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 20
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 4,
+                    "z": 30,
+                    "y": 8
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": -1,
+                      "z": 1
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": true,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack03": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "CLGGHKOBBAF",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Avatar_Lady_Bow_Anastasya_Descender_Attack03_Metatron"
+            },
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "default",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_03",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV4",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.029999999329447746,
+                    "overrideHitImpulse": {
+                      "hitLevel": "Heavy",
+                      "hitImpulseX": 400
+                    },
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "FGADGCECOEJ": 35253,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 53.20000076293945,
+                    "attackType": "Default",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 20
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 6.5,
+                    "z": 30,
+                    "y": 7.5
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": 1,
+                      "z": 0.5
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": true,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack04": {
+          "AIHECAMKEFK": 0.10000000149011612,
+          "BGPBLBIFCEG": [
+            {
+              "$type": "OAHMJBHGDNI",
+              "enable": true,
+              "globalValueKey": "_ABILITY_Anastasya_Metatron_Descender_Attack04_Count",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "Blank",
+                "Avatar_Anastasya_Monster_Metatron_Descender_Attack04_Damage01",
+                "Avatar_Anastasya_Monster_Metatron_Descender_Attack04_Damage02"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                2.5,
+                3.5
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "onThinkIntervalIsFixedUpdate": true,
+          "onThinkInterval": [
+            {
+              "$type": "AddGlobalValue",
+              "canBeHandledOnRecover": true,
+              "useLimitRange": true,
+              "maxValue": 5,
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Anastasya_Metatron_Descender_Attack04_Count",
+              "doOffStage": true,
+              "value": 1
+            }
+          ],
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "SetGlobalValue",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Anastasya_Metatron_Descender_Attack04_Count",
+              "doOffStage": true
+            }
+          ],
+          "NDJFACCPAGC": [
+            {
+              "$type": "CLGGHKOBBAF",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Avatar_Lady_Bow_Anastasya_Descender_Attack04_Metatron"
+            },
+            {
+              "$type": "SetGlobalValue",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Anastasya_Metatron_Descender_Attack04_Count",
+              "doOffStage": true
+            },
+            {
+              "$type": "TriggerThinkInterval",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack04_02": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "CLGGHKOBBAF",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Avatar_Lady_Bow_Anastasya_Descender_Attack04_02_Metatron"
+            },
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "default",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_04",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV4",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.029999999329447746,
+                    "overrideHitImpulse": {
+                      "hitLevel": "Heavy",
+                      "hitImpulseX": 400
+                    },
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "FGADGCECOEJ": 38461,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 19.600000381469727,
+                    "attackType": "Default",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 20
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 6.5,
+                    "z": 30,
+                    "y": 10
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": 1
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": true,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack04_Damage01": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 1,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "Anastasya_Descender_NormalAttack",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_04",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV2",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.029999999329447746,
+                    "overrideHitImpulse": {
+                      "hitLevel": "Heavy",
+                      "hitImpulseX": 400
+                    },
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attenuationTag": "Anastasya_Descender_NormalAttack",
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "strikeType": "Slash",
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "elementDurability": 25,
+                    "FGADGCECOEJ": 6931,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 19.600000381469727,
+                    "attackType": "Melee",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "shakeDir": {
+                      "x": 1,
+                      "y": 1
+                    },
+                    "shakeRange": 0.23999999463558197,
+                    "shakeTime": 0.11999999731779099,
+                    "shakeType": "CustomVector",
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 30
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 4,
+                    "z": 30,
+                    "y": 8
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": -1,
+                      "z": 1.5
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": false,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack04_Damage02": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 1,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "Anastasya_Descender_NormalAttack",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_04",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV2",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.029999999329447746,
+                    "overrideHitImpulse": {
+                      "hitLevel": "Heavy",
+                      "hitImpulseX": 400
+                    },
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attenuationTag": "Anastasya_Descender_NormalAttack",
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "strikeType": "Slash",
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "elementDurability": 25,
+                    "FGADGCECOEJ": 6931,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 19.600000381469727,
+                    "attackType": "Melee",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 20
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 4,
+                    "z": 30,
+                    "y": 8
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": -1,
+                      "z": 1.5
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": false,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack05": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "CLGGHKOBBAF",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Avatar_Lady_Bow_Anastasya_Descender_Attack05_Metatron"
+            }
+          ],
+          "minus_one": -1
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack05_Damage01": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 1,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "Anastasya_Descender_NormalAttack",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_05",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV2",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.029999999329447746,
+                    "overrideHitImpulse": {
+                      "hitLevel": "Heavy",
+                      "hitImpulseX": 400
+                    },
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attenuationTag": "Anastasya_Descender_NormalAttack",
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "strikeType": "Slash",
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "elementDurability": 25,
+                    "FGADGCECOEJ": 8349,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 23.600000381469727,
+                    "attackType": "Melee",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "shakeDir": {
+                      "x": 1,
+                      "y": 1
+                    },
+                    "shakeRange": 0.23999999463558197,
+                    "shakeTime": 0.11999999731779099,
+                    "shakeType": "CustomVector",
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 30
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 5.5,
+                    "z": 30,
+                    "y": 6
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": 1,
+                      "z": -0.5
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": false,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack05_Damage02": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 1,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "Anastasya_Descender_NormalAttack",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_05",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV2",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.029999999329447746,
+                    "overrideHitImpulse": {
+                      "hitLevel": "Heavy",
+                      "hitImpulseX": 400
+                    },
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attenuationTag": "Anastasya_Descender_NormalAttack",
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "strikeType": "Slash",
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "elementDurability": 25,
+                    "FGADGCECOEJ": 8349,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 23.600000381469727,
+                    "attackType": "Melee",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 20
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 5.5,
+                    "z": 30,
+                    "y": 6
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": 1,
+                      "z": -0.5
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": false,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack05_Damage03": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 1,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "TriggerAttackEvent",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "attackEvent": {
+                "attackInfo": {
+                  "attenuationGroup": "default",
+                  "HBOOKFMCODC": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "onHitEffectName": "default"
+                  },
+                  "attackTag": "NormalAttack_05",
+                  "hitPattern": {
+                    "BPIJOAMNKIH": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    },
+                    "hitImpulseType": "LV4",
+                    "retreatType": "ByAttackerForward",
+                    "hitHaltTime": 0.029999999329447746,
+                    "overrideHitImpulse": {
+                      "hitLevel": "Heavy",
+                      "hitImpulseX": 400
+                    },
+                    "hitHaltTimeScale": 0.009999999776482582,
+                    "onHitEffectName": "Eff_Avatar_Lady_Bow_Anastasya_Descender_BeHit"
+                  },
+                  "attackProperty": {
+                    "ELIEOGNBGKG": 1,
+                    "OEGPBCHMCOE": 9.99999993922529e-09,
+                    "FGADGCECOEJ": 46928,
+                    "elementType": "Ice",
+                    "HJHPJLGAHHP": true,
+                    "enBreak": 23.600000381469727,
+                    "attackType": "Default",
+                    "elementRank": 1
+                  },
+                  "cameraShake": {
+                    "extension": {
+                      "baseCycle": 0.11999999731779099,
+                      "baseOnCamera": true,
+                      "cycleDamping": 0.11999999731779099,
+                      "rangeAttenuation": 0.5
+                    },
+                    "shakeDistance": 20
+                  },
+                  "canBeModifiedBy": "OriginOwner",
+                  "INKGMIHAPMA": {
+                    "NDIBGPPKGJP": "Shake"
+                  }
+                },
+                "attackPattern": {
+                  "$type": "ConfigAttackBox",
+                  "size": {
+                    "x": 5.5,
+                    "z": 30,
+                    "y": 6
+                  },
+                  "triggerType": "TriggerNoRepeat",
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": 1
+                    }
+                  },
+                  "massiveAttackRatio": 1,
+                  "MPNIJNGFBIH": {
+                    "INOCAOHPEBB": {
+                      "value": 1,
+                      "GGOHGMFHHEC": true
+                    }
+                  }
+                }
+              },
+              "doOffStage": true,
+              "targetType": "Enemy"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        },
+        "Avatar_Anastasya_Monster_Metatron_Descender_Attack05_DamageDriver": {
+          "AIHECAMKEFK": 0.10000000149011612,
+          "BGPBLBIFCEG": [
+            {
+              "$type": "OAHMJBHGDNI",
+              "enable": true,
+              "globalValueKey": "_ABILITY_Anastasya_Metatron_Descender_Attack05_Count",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "Blank",
+                "Avatar_Anastasya_Monster_Metatron_Descender_Attack05_Damage01",
+                "Avatar_Anastasya_Monster_Metatron_Descender_Attack05_Damage02",
+                "Avatar_Anastasya_Monster_Metatron_Descender_Attack05_Damage03"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                1.5,
+                2.5,
+                3.5
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "onThinkIntervalIsFixedUpdate": true,
+          "onThinkInterval": [
+            {
+              "$type": "AddGlobalValue",
+              "canBeHandledOnRecover": true,
+              "useLimitRange": true,
+              "maxValue": 5,
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Anastasya_Metatron_Descender_Attack05_Count",
+              "doOffStage": true,
+              "value": 1
+            }
+          ],
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "SetGlobalValue",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Anastasya_Metatron_Descender_Attack05_Count",
+              "doOffStage": true
+            }
+          ],
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetGlobalValue",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Anastasya_Metatron_Descender_Attack05_Count",
+              "doOffStage": true
+            },
+            {
+              "$type": "TriggerThinkInterval",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1
+        },
+        "Blank": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "UNIQUE_Avatar_Anastasya_Metatron_ExShoot": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "NOMMMKLEGMH",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_AbilityGroup_Quest_V7_3_Anastasya_ExShoot",
+              "doOffStage": true
+            }
+          ],
+          "NDJFACCPAGC": [
+            {
+              "$type": "NOMMMKLEGMH",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_AbilityGroup_Quest_V7_3_Anastasya_ExShoot",
+              "doOffStage": true,
+              "value": 1
+            }
+          ],
+          "minus_one": -1
+        },
+        "UNIQUE_Avatar_Anastasya_Metatron_GV_Listener": {
+          "BGPBLBIFCEG": [
+            {
+              "$type": "AttachModifierToGlobalValueMixin",
+              "gvInTalk": true,
+              "removeAppliedModifier": true,
+              "BHOPIMCBHNH": true,
+              "DMMGGANFIBI": true,
+              "globalValueKey": "GV_AbilityGroup_Quest_V7_3_Anastasya_ExtraBlade",
+              "globalValueTarget": "Team",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "UNIQUE_Avatar_Anastasya_Monster_Metatron_Driver"
+              ],
+              "valueSteps": [
+                0.5,
+                1.5
+              ],
+              "MCKDGMIPCGB": true,
+              "MHDNFIFFBLJ": true
+            }
+          ],
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "UNIQUE_Avatar_Anastasya_Monster_Metatron_Descender_Driver": {
+          "AIHECAMKEFK": 0.10000000149011612,
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "onThinkIntervalIsFixedUpdate": true,
+          "onThinkInterval": [
+            {
+              "$type": "AddElementDurability",
+              "canBeHandledOnRecover": true,
+              "useLimitRange": true,
+              "maxValue": 9999999,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "predicates": [
+                {
+                  "$type": "FBBCJDLMNEB",
+                  "target": "Target",
+                  "modifierName": "UNIQUE_Avatar_Anastasya_ElementalArt_Hold_Handler"
+                }
+              ],
+              "modifierName": "UNIQUE_Avatar_Anastasya_ElementalArt_Hold_Timer",
+              "value": 0.10000000149011612
+            }
+          ],
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "TriggerThinkInterval",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Unique"
+        },
+        "UNIQUE_Avatar_Anastasya_Monster_Metatron_Driver": {
+          "BGPBLBIFCEG": [
+            {
+              "$type": "DIIILKDJCNN",
+              "value": -1,
+              "stateID": "Descender_Attack01",
+              "actorIceSubHurtDelta": -1,
+              "normalizeEnd": 1,
+              "normalizeStart": 0.014999999664723873,
+              "modifierName": "Avatar_Anastasya_Monster_Metatron_Descender_Attack01"
+            },
+            {
+              "$type": "DIIILKDJCNN",
+              "value": -1,
+              "stateID": "Descender_Attack02",
+              "actorIceSubHurtDelta": -1,
+              "normalizeEnd": 1,
+              "normalizeStart": 0.012000000104308128,
+              "modifierName": "Avatar_Anastasya_Monster_Metatron_Descender_Attack02"
+            },
+            {
+              "$type": "DIIILKDJCNN",
+              "value": -1,
+              "stateID": "Descender_Attack02",
+              "actorIceSubHurtDelta": -1,
+              "normalizeEnd": 1,
+              "normalizeStart": 0.06800000369548798,
+              "modifierName": "Avatar_Anastasya_Monster_Metatron_Descender_Attack02_02"
+            },
+            {
+              "$type": "DIIILKDJCNN",
+              "value": -1,
+              "stateID": "Descender_Attack03",
+              "actorIceSubHurtDelta": -1,
+              "normalizeEnd": 1,
+              "normalizeStart": 0.0560000017285347,
+              "modifierName": "Avatar_Anastasya_Monster_Metatron_Descender_Attack03"
+            },
+            {
+              "$type": "DIIILKDJCNN",
+              "value": -1,
+              "stateID": "Descender_Attack04",
+              "actorIceSubHurtDelta": -1,
+              "normalizeEnd": 1,
+              "normalizeStart": 0.04399999976158142,
+              "modifierName": "Avatar_Anastasya_Monster_Metatron_Descender_Attack04"
+            },
+            {
+              "$type": "DIIILKDJCNN",
+              "value": -1,
+              "stateID": "Descender_Attack04",
+              "actorIceSubHurtDelta": -1,
+              "normalizeEnd": 1,
+              "normalizeStart": 0.10700000077486038,
+              "modifierName": "Avatar_Anastasya_Monster_Metatron_Descender_Attack04_02"
+            },
+            {
+              "$type": "DIIILKDJCNN",
+              "value": -1,
+              "stateID": "Descender_Attack05",
+              "actorIceSubHurtDelta": -1,
+              "normalizeEnd": 1,
+              "normalizeStart": 0.07999999821186066,
+              "modifierName": "Avatar_Anastasya_Monster_Metatron_Descender_Attack05_DamageDriver"
+            },
+            {
+              "$type": "DIIILKDJCNN",
+              "value": -1,
+              "stateID": "Descender_Attack05",
+              "actorIceSubHurtDelta": -1,
+              "normalizeEnd": 1,
+              "normalizeStart": 0.0860000029206276,
+              "modifierName": "Avatar_Anastasya_Monster_Metatron_Descender_Attack05"
+            }
+          ],
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "CAEBKCLOLHP",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "modifierName": "UNIQUE_Avatar_Anastasya_Monster_Metatron_Descender_Driver"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Unique"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "onAbilityStart": [
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "target": "CurTeamAvatars",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Mercy_FrozenSelf"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "target": "CurTeamAvatars",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Mercy_FrozenSelf_State"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "target": "CurTeamAvatars",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Frozen_Handler"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "target": "CurTeamAvatars",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Descender_Frozen_SwitchProtect"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "target": "CurTeamAvatars",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Mercy_Sealed_ClearDelay"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "target": "CurTeamAvatars",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Descender_Sealed_ClearDelay"
+        },
+        {
+          "$type": "SetGlobalValue",
+          "canBeHandledOnRecover": true,
+          "target": "CurTeamAvatars",
+          "actorIceSubHurtDelta": -1,
+          "key": "_ABILITY_Anastasya_IsSealed",
+          "doOffStage": true
+        },
+        {
+          "$type": "SetGlobalValue",
+          "canBeHandledOnRecover": true,
+          "target": "CurTeamAvatars",
+          "actorIceSubHurtDelta": -1,
+          "key": "_ABILITY_Anastasya_SealedBuffActive",
+          "doOffStage": true
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_ElementalArt_Click_Handler"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_ElementalArt_Click_CasterHandler"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_ElementalArt_Hold_Handler"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_ElementalArt_Hold_Timer"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_ElementalArt_Hold_BurstSkill"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Mercy_Handler"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Mercy_BreakSkill_Grace"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Mercy_TimeGrow"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Mercy_WindowReset"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Mercy_FrozenSelf"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Mercy_FrozenSelf_State"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Descender_Handler"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Descender_TimeGrow"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Frozen_SkillHandler"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Descender_ForbidExitSkill"
+        },
+        {
+          "$type": "KGPECPOBGKC",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Avatar_Anastasya_Frozen_SwitchSkill"
+        }
+      ],
+      "abilityName": "Avatar_Anastasya_Monster_Metatron_Initialize",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "CAEBKCLOLHP",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "predicates": [
+            {
+              "$type": "ILMHBGFOAJN",
+              "target": "Target",
+              "configIdArray": [
+                10000149
+              ]
+            }
+          ],
+          "modifierName": "Avatar_Anastasya_Monster_Metatron_Initialize_Handler"
+        }
+      ],
+      "modifiers": {
+        "Avatar_Anastasya_Monster_Metatron_Initialize_Handler": {
+          "BGPBLBIFCEG": [
+            {
+              "$type": "DoActionOnGlobalValueChangeMixin",
+              "gvInTalk": true,
+              "globalValueKey": "_MONSTER_METATRON_S03_CLEAR_",
+              "actorIceSubHurtDelta": -1,
+              "actions": [
+                {
+                  "$type": "TriggerAbility",
+                  "canBeHandledOnRecover": true,
+                  "actorIceSubHurtDelta": -1,
+                  "doOffStage": true,
+                  "predicates": [
+                    {
+                      "$type": "CAOJLAOHHDE",
+                      "target": "Target",
+                      "key": "_MONSTER_METATRON_S03_CLEAR_",
+                      "value": 1
+                    }
+                  ],
+                  "target": "Other",
+                  "abilityName": "Avatar_Anastasya_Monster_Metatron_Initialize"
+                }
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "forcePreloadLuaList": [
+    "1558373303328772614"
+  ],
+  "showType": "QUEST_HIDDEN",
+  "luaPath": "Actor/Quest/AQ7039",
+  "showRedPoint": true,
+  "HGFFNBIGPJK": true,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "id": 7039,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 703901,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            703901,
+            0
+          ]
+        }
+      ],
+      "mainId": 7039,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ACTIVATE_PERSISTENT_DUNGEON_SCENE",
+          "param": [
+            "20374"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_BEGIN_HOLY_SOIL"
+        }
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "703904"
+          ]
+        }
+      ],
+      "subId": 703902,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_GLOBAL_VAR_EQUAL",
+          "param": [
+            703901,
+            1
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_ACTIVITY_END",
+          "param": [
+            2052001,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_NOT_EQUAL",
+          "param": [
+            702301,
+            3
+          ]
+        }
+      ],
+      "mainId": 7039
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "subId": 703903,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            703903,
+            0
+          ]
+        }
+      ],
+      "mainId": 7039,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_CLEAR_PERSISTENT_DUNGEON_SCENE",
+          "param": [
+            "20374"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_FINISH_HOLY_SOIL"
+        },
+        {
+          "type": "QUEST_EXEC_LOCK_POINT",
+          "param": [
+            "3",
+            "2275"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_LOCK_POINT",
+          "param": [
+            "3",
+            "2279"
+          ]
+        }
+      ],
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 703904,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            703904,
+            0
+          ]
+        }
+      ],
+      "mainId": 7039,
+      "descTextMapHash": 292351548
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 703905,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            703905,
+            0
+          ]
+        }
+      ],
+      "mainId": 7039,
+      "descTextMapHash": 159454036
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 703906,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            702301,
+            3
+          ]
+        }
+      ],
+      "mainId": 7039,
+      "descTextMapHash": 1861551676
+    }
+  ],
+  "preloadLuaList": [
+    "12657392751979364678"
+  ]
+}

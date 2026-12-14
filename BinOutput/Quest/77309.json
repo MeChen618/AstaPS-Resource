@@ -1,0 +1,118 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "luaPath": "Actor/Quest/WQ77309",
+  "type": "WQ",
+  "talks": [
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 773090101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77309,
+      "lockGameTime": true,
+      "assetIndex": "317109343955288013",
+      "priority": 5,
+      "npcId": [
+        1005
+      ],
+      "id": 7730901,
+      "beginCond": [
+        {
+          "param": [
+            "7730903",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "titleTextMapHash": 227109599,
+  "descTextMapHash": 1563944710,
+  "id": 77309,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7730901,
+      "finishCond": [
+        {
+          "param_str": "18,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "param_str": "0,4",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7730901,
+            0
+          ]
+        }
+      ],
+      "mainId": 77309,
+      "descTextMapHash": 3858938628
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7730902,
+      "finishCond": [
+        {
+          "param_str": "Q7730902",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77309,
+      "descTextMapHash": 4266140396
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7730903,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7730901,
+            0
+          ]
+        }
+      ],
+      "mainId": 77309,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133722266,2"
+          ]
+        }
+      ],
+      "descTextMapHash": 2061854692,
+      "finishParent": true
+    }
+  ]
+}

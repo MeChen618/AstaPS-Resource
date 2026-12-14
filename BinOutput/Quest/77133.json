@@ -1,0 +1,76 @@
+{
+  "activeMode": "PLAY_MODE_SINGLE",
+  "luaPath": "Actor/Quest/WQ77133",
+  "type": "WQ",
+  "talks": [
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 771330201,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "questId": 77133,
+      "assetIndex": "7188676684685031242",
+      "priority": 5,
+      "npcId": [
+        1005
+      ],
+      "id": 7713302,
+      "beginCond": [
+        {
+          "param": [
+            "7713302",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "titleTextMapHash": 3799509591,
+  "descTextMapHash": 3911720902,
+  "id": 77133,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "order": 1,
+      "subId": 7713301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7713301,
+            0
+          ]
+        }
+      ],
+      "mainId": 77133,
+      "descTextMapHash": 2436654948
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1005"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7713302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7713302,
+            0
+          ]
+        }
+      ],
+      "mainId": 77133,
+      "descTextMapHash": 1337962468,
+      "finishParent": true
+    }
+  ]
+}

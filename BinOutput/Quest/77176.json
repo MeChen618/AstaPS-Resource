@@ -1,0 +1,279 @@
+{
+  "forcePreloadLuaList": [
+    "16863623320798504709"
+  ],
+  "luaPath": "Actor/Quest/WQ77176",
+  "type": "WQ",
+  "talks": [
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 771760101,
+      "performCfg": "QuestDialogue/WQ/Snezhnaya_77176/Q7717601",
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77176,
+      "assetIndex": "1623595974093809634",
+      "priority": 5,
+      "npcId": [
+        22441
+      ],
+      "param": [
+        "[3_19293:9905.095,-498.324,3994.006]",
+        "[3_19294:9906.839,-498.386,3995.932,0.000,309.360,0.000]",
+        "[3_19295:9903.493,-498.329,3995.054,0.000,52.780,0.000]"
+      ],
+      "id": 7717601,
+      "beginCond": [
+        {
+          "param": [
+            "7717603",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    },
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 771760201,
+      "performCfg": "QuestDialogue/WQ/Snezhnaya_77176/Q7717602",
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77176,
+      "assetIndex": "4436848985953542691",
+      "priority": 5,
+      "npcId": [
+        22752
+      ],
+      "param": [
+        "[3_19296:9905.129,-498.359,3993.906]",
+        "[3_19297:9906.347,-498.380,3995.466,0.000,309.490,0.000]",
+        "[3_19298:9902.968,-498.342,3996.574,0.000,107.090,0.000]",
+        "[3_19299:9902.871,-498.319,3994.205]",
+        "[3_19300:9903.929,-498.346,3996.626,0.000,152.900,0.000]",
+        "[3_19301:9904.943,-498.348,3996.517,0.000,167.650,0.000]"
+      ],
+      "id": 7717602,
+      "beginCond": [
+        {
+          "param": [
+            "7717605",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "freeStyleDic": {
+    "22752": [
+      1214,
+      1212
+    ],
+    "22753": [
+      1214,
+      1230
+    ],
+    "22754": [
+      1214,
+      1207
+    ]
+  },
+  "showRedPoint": true,
+  "chapterId": 10277,
+  "mainQuestTag": "MAINQUEST_TAG_RANK_ZERO_WQ",
+  "suggestTrackMainQuestList": [
+    77113
+  ],
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "titleTextMapHash": 1326782279,
+  "descTextMapHash": 1333559854,
+  "id": 77176,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7717601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7717601,
+            0
+          ]
+        }
+      ],
+      "mainId": 77176,
+      "descTextMapHash": 1947794172
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_16672:9905.385,-498.634,3996.987]",
+          "25"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7717602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7717602,
+            0
+          ]
+        }
+      ],
+      "mainId": 77176,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133722114"
+          ]
+        }
+      ],
+      "npcId": [
+        22752,
+        22753,
+        22754
+      ],
+      "descTextMapHash": 946987892
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_16672:9905.385,-498.634,3996.987]",
+          "25"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7717603,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7717601,
+            0
+          ]
+        }
+      ],
+      "mainId": 77176,
+      "npcId": [
+        22441
+      ],
+      "descTextMapHash": 3224716804
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_GADGET",
+        "param": [
+          "133722027",
+          "27028",
+          "9905:-498:3996"
+        ]
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 7717604,
+      "finishCond": [
+        {
+          "param_str": "Q7717604",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77176,
+      "descTextMapHash": 1519467252
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_19914:10002.170,-504.343,3874.041]",
+          "15"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 5,
+      "subId": 7717605,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7717602,
+            0
+          ]
+        }
+      ],
+      "mainId": 77176,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "7711311",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133722027"
+          ]
+        }
+      ],
+      "npcId": [
+        22752,
+        22753,
+        22754,
+        22441
+      ],
+      "descTextMapHash": 3367667292
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "subId": 7717606,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7717605,
+            3
+          ]
+        }
+      ],
+      "mainId": 77176,
+      "descTextMapHash": 1246494380,
+      "finishParent": true
+    }
+  ],
+  "preloadLuaList": [
+    "10889421601461688524",
+    "1933616520381287470"
+  ]
+}

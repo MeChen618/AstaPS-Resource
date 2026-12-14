@@ -1,0 +1,182 @@
+{
+  "KJBJDKALING": "UI_QuestSign_ReputationSnez",
+  "activeMode": "PLAY_MODE_SINGLE",
+  "luaPath": "Actor/Quest/WQ77686",
+  "rewardIdList": [
+    177686
+  ],
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "talks": [
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 776860101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "questId": 77686,
+      "assetIndex": "17516485969446530707",
+      "priority": 5,
+      "npcId": [
+        1339
+      ],
+      "id": 7768601,
+      "beginCond": [
+        {
+          "param": [
+            "7768601",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    },
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 776860201,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "questId": 77686,
+      "assetIndex": "1757757195789029608",
+      "priority": 5,
+      "npcId": [
+        1339
+      ],
+      "id": 7768602,
+      "beginCond": [
+        {
+          "param": [
+            "7768602",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    },
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 776865101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "questId": 77686,
+      "assetIndex": "17425773859806128712",
+      "priority": 5,
+      "questIdleTalk": true,
+      "npcId": [
+        1339
+      ],
+      "id": 7768651,
+      "beginCond": [
+        {
+          "param": [
+            "7768602",
+            "3"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "HMJOIJHMGJD": true,
+  "freeStyleDic": {
+    "1339": [
+      0
+    ]
+  },
+  "showRedPoint": true,
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_SNEZ_QUEEN",
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_ALL",
+  "titleTextMapHash": 2628823879,
+  "descTextMapHash": 3020891910,
+  "id": 77686,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 1162,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[1162_201:-39.941,0.578,0.386,0.000,276.702,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7768601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7768601,
+            0
+          ]
+        }
+      ],
+      "mainId": 77686,
+      "npcId": [
+        1339
+      ],
+      "FABHGLLGFHN": "QUEST_SHOW_ON_FOCUS_REQ",
+      "exclusivePlaceList": [
+        11620001
+      ],
+      "descTextMapHash": 2069588508
+    },
+    {
+      "guide": {
+        "guideScene": 1162,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[1162_202:-40.772,0.578,1.233,0.000,170.604,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7768602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7768602,
+            0
+          ]
+        }
+      ],
+      "mainId": 77686,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "201162005",
+            "1",
+            "11620001"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7768601",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        1339
+      ],
+      "exclusivePlaceList": [
+        11620001
+      ],
+      "descTextMapHash": 941931172,
+      "finishParent": true
+    }
+  ]
+}
