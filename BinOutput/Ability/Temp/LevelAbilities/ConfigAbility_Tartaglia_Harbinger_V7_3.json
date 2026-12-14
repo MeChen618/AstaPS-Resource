@@ -1,0 +1,851 @@
+[
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "abilityMixins": [
+        {
+          "$type": "AttachToStateGroupNormalizedTimeMixin",
+          "value": -1,
+          "FAFDAAGGGFH": true,
+          "stateGroupIDs": [
+            "State_Group_Avatar_Normal_Attack"
+          ],
+          "actorIceSubHurtDelta": -1,
+          "normalizeEnd": 0.3499999940395355,
+          "modifierName": "Tartaglia_Harbinger_NormalAttack_CoAttack_AttackMark"
+        }
+      ],
+      "abilitySpecials": {
+        "NormalAttack_CoAttack_CD": 0
+      },
+      "abilityName": "LevelAbility_Tartaglia_Harbinger_V7_3_NormalAttack_CoAttack",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "modifiers": {
+        "Tartaglia_Harbinger_NormalAttack_CoAttack_AttackMark": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "ApplyModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "UNIQUE_Tartaglia_Harbinger_NormalAttack_CoAttack_CD"
+            }
+          ],
+          "minus_one": -1
+        },
+        "UNIQUE_Tartaglia_Harbinger_NormalAttack_CoAttack_CD": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "duration": 1,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "ServerLuaCall",
+              "canBeHandledOnRecover": true,
+              "funcName": "SLC_ASkillTrigger",
+              "luaCallType": "CurGalleryControlGroup",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornBySelf",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "$type": "ConfigDirectionByAttackTarget",
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "offset": {
+                  "x": 1.5,
+                  "z": 0.30000001192092896,
+                  "y": 1.2999999523162842
+                }
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Activity_Tartaglia_Bow_RangeAttack"
+            },
+            {
+              "$type": "DIECJHJAMLF",
+              "successActions": [
+                {
+                  "$type": "TriggerBullet",
+                  "canBeHandledOnRecover": true,
+                  "CKMMOALFKJD": true,
+                  "bulletID": 40034321,
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "$type": "ConfigDirectionByAttackTarget",
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": 1.5,
+                      "z": 0.30000001192092896,
+                      "y": 1.2999999523162842
+                    }
+                  },
+                  "HOGIKPJBLLD": true,
+                  "actorIceSubHurtDelta": -1,
+                  "trackTarget": "SelfAttackTarget",
+                  "doOffStage": false
+                }
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "MKAKLFHKJHI": [
+                {
+                  "$type": "ByHasAttackTarget"
+                }
+              ],
+              "ONAJJJKDOOF": [
+                {
+                  "$type": "TriggerBullet",
+                  "canBeHandledOnRecover": true,
+                  "CKMMOALFKJD": true,
+                  "bulletID": 40034321,
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "$type": "ConfigDirectionByAttackTarget",
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "x": 1.7999999523162842,
+                      "z": 0.30000001192092896,
+                      "y": 0.800000011920929
+                    }
+                  },
+                  "HOGIKPJBLLD": true,
+                  "LODEHGPPCBI": {
+                    "$type": "SelectTargetsByShape",
+                    "shapeName": "CircleR15",
+                    "entityTypePriority": [
+                      "Monster"
+                    ],
+                    "NLNIBNNOOCK": {
+                      "APKLAIJMEIL": {
+                        "HHNLJKNBKPP": 180
+                      },
+                      "value": 10,
+                      "direction": {
+                        "maxAngle": 180
+                      },
+                      "onGroundRaycastUpDist": 2
+                    },
+                    "sizeRatio": 1,
+                    "campTargetType": "Enemy",
+                    "topLimit": 1,
+                    "sortType": "Nearest",
+                    "OHPBIMKFIDK": true
+                  },
+                  "actorIceSubHurtDelta": -1,
+                  "trackTarget": "SelfAttackTarget",
+                  "doOffStage": false
+                }
+              ]
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Unique"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilitySpecials": {
+        "NormalAttack_CoAttack_Damage": 0
+      },
+      "onAbilityStart": [
+        {
+          "$type": "FireEffect",
+          "canBeHandledOnRecover": true,
+          "born": {
+            "$type": "ConfigBornByCollisionPoint",
+            "APKLAIJMEIL": {
+              "HHNLJKNBKPP": 180
+            },
+            "value": 10,
+            "direction": {
+              "maxAngle": 180
+            },
+            "onGroundRaycastUpDist": 2
+          },
+          "effectTempleteID": -1,
+          "actorIceSubHurtDelta": -1,
+          "scale": 1,
+          "doOffStage": false,
+          "effectPattern": "Eff_Activity_Tartaglia_Bow_RangeAttack_BulletHit"
+        },
+        {
+          "$type": "TriggerAttackEvent",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "attackEvent": {
+            "attackInfo": {
+              "attenuationGroup": "default",
+              "HBOOKFMCODC": {
+                "BPIJOAMNKIH": {
+                  "value": 1,
+                  "GGOHGMFHHEC": true
+                },
+                "onHitEffectName": "default"
+              },
+              "attackTag": "Normal_Attack",
+              "hitPattern": {
+                "BPIJOAMNKIH": {
+                  "value": 1,
+                  "GGOHGMFHHEC": true
+                },
+                "hitImpulseType": "LV1",
+                "retreatType": "ByHitDirection",
+                "onHitEffectName": "none"
+              },
+              "attackProperty": {
+                "strikeType": "Pierce",
+                "elementDurability": 25,
+                "elementType": "Water",
+                "damagePercentage": "NormalAttack_CoAttack_Damage",
+                "enBreak": 30,
+                "attackType": "Range",
+                "elementRank": 1
+              },
+              "cameraShake": {
+                "extension": {
+                  "baseCycle": 0.11999999731779099,
+                  "baseOnCamera": true,
+                  "cycleDamping": 0.11999999731779099,
+                  "rangeAttenuation": 0.5
+                },
+                "shakeDistance": 20
+              },
+              "canBeModifiedBy": "OriginOwner",
+              "INKGMIHAPMA": {
+                "NDIBGPPKGJP": "Shake"
+              }
+            },
+            "attackPattern": {
+              "$type": "ConfigAttackSphere",
+              "radius": 0.5,
+              "triggerType": "TriggerNoRepeat",
+              "born": {
+                "$type": "ConfigBornByCollisionPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "massiveAttackRatio": 1,
+              "MPNIJNGFBIH": {
+                "INOCAOHPEBB": {
+                  "value": 1,
+                  "GGOHGMFHHEC": true
+                }
+              }
+            }
+          },
+          "doOffStage": false,
+          "targetType": "Enemy"
+        },
+        {
+          "$type": "KillSelf",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "configIdArray": [
+            40034321
+          ],
+          "doOffStage": false,
+          "killSelfType": "Normal"
+        }
+      ],
+      "abilityName": "Gadget_Tartaglia_Harbinger_V7_3_NormalAttack_CoAttack_Bullet",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "Tartaglia_Harbinger_NormalAttack_CoAttack_Bullet_Effect"
+        }
+      ],
+      "modifiers": {
+        "Tartaglia_Harbinger_NormalAttack_CoAttack_Bullet_Effect": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Activity_Tartaglia_Bow_RangeAttack_BulletTrail"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "abilityMixins": [
+        {
+          "$type": "OnAvatarUseSkillMixin",
+          "clearSkillIdDelay": 0.20000000298023224,
+          "onTriggerSkill": [
+            {
+              "$type": "ServerLuaCall",
+              "canBeHandledOnRecover": true,
+              "funcName": "SLC_ESkillTrigger",
+              "luaCallType": "CurGalleryControlGroup",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "SetSelfAttackTarget",
+              "otherTargets": {
+                "$type": "SelectTargetsByShape",
+                "shapeName": "CircleR15H15",
+                "NLNIBNNOOCK": {
+                  "APKLAIJMEIL": {
+                    "HHNLJKNBKPP": 180
+                  },
+                  "value": 10,
+                  "direction": {
+                    "maxAngle": 180
+                  },
+                  "onGroundRaycastUpDist": 2
+                },
+                "sizeRatio": 1,
+                "campTargetType": "Enemy",
+                "topLimit": 1,
+                "sortType": "Nearest"
+              },
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "predicates": [
+                {
+                  "$type": "ByEntityTypes",
+                  "target": "Target",
+                  "entityTypes": [
+                    "Monster"
+                  ],
+                  "value": -1
+                },
+                {
+                  "$type": "ByTargetGlobalValue",
+                  "target": "Target",
+                  "compareType": "NoneOrEqual",
+                  "key": "_ANIMAL_ENTITY_TYPE"
+                }
+              ]
+            },
+            {
+              "$type": "SetTargetToTargetKey",
+              "canBeHandledOnRecover": true,
+              "IFLMIMGJFDC": "SelfAttackTarget",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "targetKey": "_ABILITY_Tartaglia_Harbinger_ElementalSkill_CoAttack_TargetPos"
+            },
+            {
+              "$type": "SetGlobalPos",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornBySelectedPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "target": "SelfAttackTarget",
+              "actorIceSubHurtDelta": -1,
+              "key": "_ABILITY_Tartaglia_Harbinger_ElementalSkill_CoAttack_TargetPos",
+              "doOffStage": false
+            },
+            {
+              "$type": "DIECJHJAMLF",
+              "successActions": [
+                {
+                  "$type": "TriggerBullet",
+                  "canBeHandledOnRecover": true,
+                  "CKMMOALFKJD": true,
+                  "bulletID": 40034322,
+                  "born": {
+                    "$type": "ConfigBornByGlobalValue",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "KBOBCHGAMFB": "Caster",
+                    "onGroundRaycastUpDist": 2,
+                    "positionKey": "_ABILITY_Tartaglia_Harbinger_ElementalSkill_CoAttack_TargetPos"
+                  },
+                  "HOGIKPJBLLD": true,
+                  "actorIceSubHurtDelta": -1,
+                  "trackTarget": "SelfAttackTarget",
+                  "doOffStage": false
+                }
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "MKAKLFHKJHI": [
+                {
+                  "$type": "ByHasAttackTarget"
+                }
+              ],
+              "ONAJJJKDOOF": [
+                {
+                  "$type": "TriggerBullet",
+                  "canBeHandledOnRecover": true,
+                  "CKMMOALFKJD": true,
+                  "bulletID": 40034322,
+                  "born": {
+                    "$type": "ConfigBornBySelf",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "offset": {
+                      "z": 5
+                    }
+                  },
+                  "HOGIKPJBLLD": true,
+                  "actorIceSubHurtDelta": -1,
+                  "trackTarget": "SelfAttackTarget",
+                  "doOffStage": false
+                }
+              ]
+            }
+          ],
+          "actorIceSubHurtDelta": -1,
+          "useSkillStart": true
+        }
+      ],
+      "abilityName": "LevelAbility_Tartaglia_Harbinger_V7_3_ElementalSkill_CoAttack",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilitySpecials": {
+        "ElementalSkill_CoAttack_Damage": 0
+      },
+      "onAbilityStart": [
+        {
+          "$type": "TriggerAttackEvent",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "attackEvent": {
+            "attackInfo": {
+              "attenuationGroup": "default",
+              "HBOOKFMCODC": {
+                "BPIJOAMNKIH": {
+                  "value": 1,
+                  "GGOHGMFHHEC": true
+                },
+                "onHitEffectName": "default"
+              },
+              "attackTag": "Elemental_Art",
+              "hitPattern": {
+                "BPIJOAMNKIH": {
+                  "value": 1,
+                  "GGOHGMFHHEC": true
+                },
+                "hitImpulseType": "LV3",
+                "retreatType": "ByHitDirection",
+                "hitHaltTimeScale": 0.05000000074505806,
+                "onHitEffectName": "default"
+              },
+              "attackProperty": {
+                "elementDurability": 25,
+                "elementType": "Electric",
+                "damagePercentage": "ElementalSkill_CoAttack_Damage",
+                "enBreak": 25,
+                "attackType": "Range",
+                "elementRank": 1
+              },
+              "cameraShake": {
+                "extension": {
+                  "baseCycle": 0.11999999731779099,
+                  "baseOnCamera": true,
+                  "cycleDamping": 0.11999999731779099,
+                  "rangeAttenuation": 0.5
+                },
+                "shakeDistance": 20
+              },
+              "canBeModifiedBy": "OriginOwner",
+              "INKGMIHAPMA": {
+                "NDIBGPPKGJP": "Shake"
+              }
+            },
+            "attackPattern": {
+              "$type": "ConfigAttackSphere",
+              "radius": 0.5,
+              "triggerType": "TriggerNoRepeat",
+              "born": {
+                "$type": "ConfigBornByCollisionPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "massiveAttackRatio": 1,
+              "MPNIJNGFBIH": {
+                "INOCAOHPEBB": {
+                  "value": 1,
+                  "GGOHGMFHHEC": true
+                }
+              }
+            }
+          },
+          "doOffStage": false,
+          "targetType": "Enemy"
+        }
+      ],
+      "abilityName": "Gadget_Tartaglia_Harbinger_V7_3_ElementalSkill_CoAttack_Bullet",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "Tartaglia_Harbinger_ElementalSkill_CoAttack_Bullet_Effect"
+        }
+      ],
+      "modifiers": {
+        "Tartaglia_Harbinger_ElementalSkill_CoAttack_Bullet_Effect": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_Monster_Tartaglia_Harbinger_NormalAttack05_Bullet"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "abilityMixins": [
+        {
+          "$type": "OnAvatarUseSkillMixin",
+          "onTriggerUltimateSkill": [
+            {
+              "$type": "ApplyModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "UNIQUE_Tartaglia_Harbinger_ElementalBurst_CoAttack_CD"
+            }
+          ],
+          "clearSkillIdDelay": 0.20000000298023224,
+          "actorIceSubHurtDelta": -1,
+          "useSkillStart": true
+        }
+      ],
+      "abilitySpecials": {
+        "ElementalBurst_CoAttack_CD": 0
+      },
+      "abilityName": "LevelAbility_Tartaglia_Harbinger_V7_3_ElementalBurst_CoAttack",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "modifiers": {
+        "UNIQUE_Tartaglia_Harbinger_ElementalBurst_CoAttack_CD": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "duration": "ElementalBurst_CoAttack_CD",
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "ServerLuaCall",
+              "canBeHandledOnRecover": true,
+              "funcName": "SLC_QSkillTrigger",
+              "luaCallType": "CurGalleryControlGroup",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "TriggerAbility",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "target": "Other",
+              "abilityName": "Gadget_Tartaglia_Harbinger_RushAtk_CreateGadget"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Unique"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "abilitySpecials": {
+        "TSkill_ChargeMax": 0,
+        "TSkill_ChargePerKill": 0,
+        "TSkill_ChargePerSecond": 0
+      },
+      "onRemoved": [
+        {
+          "$type": "SetGlobalValue",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "key": "GV_Tartaglia_Harbinger_V7_3_TSkill_Charge",
+          "doOffStage": false
+        }
+      ],
+      "abilityName": "LevelAbility_Tartaglia_Harbinger_V7_3_TSkill_Controller",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "UNIQUE_Tartaglia_Harbinger_V7_3_TSkill_Controller"
+        },
+        {
+          "$type": "SetGlobalValue",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "key": "GV_Tartaglia_Harbinger_V7_3_TSkill_Charge",
+          "doOffStage": false,
+          "value": "TSkill_ChargeMax"
+        }
+      ],
+      "modifiers": {
+        "UNIQUE_Tartaglia_Harbinger_V7_3_TSkill_Controller": {
+          "thinkInterval": 1,
+          "modifierMixins": [
+            {
+              "$type": "ActivitySkillMixin",
+              "priority": "Activity",
+              "actorIceSubHurtDelta": -1,
+              "PEONHILPDLC": 20239
+            },
+            {
+              "$type": "OnAvatarUseSkillMixin",
+              "clearSkillIdDelay": 0.20000000298023224,
+              "onTriggerSkill": [
+                {
+                  "$type": "ModifyAvatarSkillCD",
+                  "canBeHandledOnRecover": true,
+                  "cdRatio": -1,
+                  "actorIceSubHurtDelta": -1,
+                  "doOffStage": true,
+                  "skillSlot": [
+                    2
+                  ]
+                }
+              ],
+              "actorIceSubHurtDelta": -1,
+              "useSkillStart": true
+            },
+            {
+              "$type": "DoActionByKillingMixin",
+              "onKill": [
+                {
+                  "$type": "AddGlobalValue",
+                  "canBeHandledOnRecover": true,
+                  "useLimitRange": true,
+                  "maxValue": "TSkill_ChargeMax",
+                  "actorIceSubHurtDelta": -1,
+                  "key": "GV_Tartaglia_Harbinger_V7_3_TSkill_Charge",
+                  "doOffStage": false,
+                  "value": "TSkill_ChargePerKill"
+                }
+              ],
+              "detectWindow": 0.6000000238418579,
+              "actorIceSubHurtDelta": -1
+            }
+          ],
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "onThinkInterval": [
+            {
+              "$type": "AddGlobalValue",
+              "canBeHandledOnRecover": true,
+              "useLimitRange": true,
+              "maxValue": "TSkill_ChargeMax",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_Tartaglia_Harbinger_V7_3_TSkill_Charge",
+              "doOffStage": false,
+              "value": "TSkill_ChargePerSecond"
+            }
+          ],
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1,
+          "stacking": "Unique"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "onAbilityStart": [
+        {
+          "$type": "ServerLuaCall",
+          "canBeHandledOnRecover": true,
+          "funcName": "SLC_TSkillTrigger",
+          "luaCallType": "CurGalleryControlGroup",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false
+        },
+        {
+          "$type": "SetGlobalValue",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "key": "GV_Tartaglia_Harbinger_V7_3_TSkill_Charge",
+          "doOffStage": false
+        },
+        {
+          "$type": "ModifyAvatarSkillCD",
+          "canBeHandledOnRecover": true,
+          "cdRatio": -1,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "skillSlot": [
+            2
+          ]
+        },
+        {
+          "$type": "TriggerAbility",
+          "canBeHandledOnRecover": true,
+          "MNADBDOIOGM": true,
+          "actorIceSubHurtDelta": -1,
+          "CFPNOMHBGIA": true,
+          "doOffStage": true,
+          "target": "Other",
+          "abilityName": "Gadget_Tartaglia_Harbinger_CoverAttack_SideAnchor_CreateAttack"
+        }
+      ],
+      "abilityName": "LevelAbility_Tartaglia_Harbinger_V7_3_TSkill",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      }
+    }
+  }
+]

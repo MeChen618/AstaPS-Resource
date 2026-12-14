@@ -1,0 +1,1938 @@
+[
+  {
+    "Default": {
+      "abilityName": "SceneObj_Activity_VennessaEventParkour_JumpGate_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ChangeTag",
+          "isAdd": true,
+          "canBeHandledOnRecover": true,
+          "tag": "VennessaParkour_JumpGate",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "LoopEffect"
+        }
+      ],
+      "modifiers": {
+        "LoopEffect": {
+          "modifierMixins": [
+            {
+              "$type": "AttachModifierToGlobalValueMixin",
+              "gvInTalk": true,
+              "removeAppliedModifier": true,
+              "BHOPIMCBHNH": true,
+              "DMMGGANFIBI": true,
+              "globalValueKey": "GV_IsFinalTrack",
+              "globalValueTarget": "Team",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "NormalEffect",
+                "SuperEffect"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                1.5
+              ],
+              "MCKDGMIPCGB": true,
+              "MHDNFIFFBLJ": true
+            },
+            {
+              "$type": "AttachModifierToGlobalValueMixin",
+              "gvInTalk": true,
+              "removeAppliedModifier": true,
+              "BHOPIMCBHNH": true,
+              "DMMGGANFIBI": true,
+              "globalValueKey": "GV_IsFinalQte",
+              "globalValueTarget": "Team",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "NoWitchTime",
+                "WitchTime"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                1.5
+              ],
+              "MCKDGMIPCGB": true,
+              "MHDNFIFFBLJ": true
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_VennessaEventParkour_DivingPlatform_01"
+            }
+          ],
+          "minus_one": -1
+        },
+        "NoWitchTime": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "NormalEffect": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SendEffectTrigger",
+              "canBeHandledOnRecover": true,
+              "parameter": "State",
+              "type": "Int",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "effectPattern": "Eff_SceneObj_VennessaEventParkour_DivingPlatform_01"
+            }
+          ],
+          "minus_one": -1
+        },
+        "SuperEffect": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SendEffectTrigger",
+              "canBeHandledOnRecover": true,
+              "parameter": "State",
+              "type": "Int",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "value": 201,
+              "effectPattern": "Eff_SceneObj_VennessaEventParkour_DivingPlatform_01"
+            }
+          ],
+          "minus_one": -1
+        },
+        "WitchTime": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "onFieldEnter": [
+        {
+          "$type": "DIECJHJAMLF",
+          "canBeHandledOnRecover": true,
+          "target": "Target",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "MKAKLFHKJHI": [
+            {
+              "$type": "ByHasModifier",
+              "target": "Vehicle",
+              "modifierName": "Vehicle_isAcc"
+            }
+          ],
+          "ONAJJJKDOOF": [
+            {
+              "$type": "ApplyModifier",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "UNIQUE_VennessaParkour_SpikeTrap_VehicleDec"
+            },
+            {
+              "$type": "ApplyModifier",
+              "otherTargets": {
+                "$type": "MEINAOLKNBJ",
+                "MFMHOMKOLEF": {
+                  "$type": "LIDABPKFBNF",
+                  "target": "TargetVehicle"
+                },
+                "KMOMNIEAJOK": {
+                  "$type": "LIDABPKFBNF",
+                  "target": "Target"
+                }
+              },
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "FollowEff"
+            },
+            {
+              "$type": "ActCameraShake",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "actorIceSubHurtDelta": -1,
+              "cameraShake": {
+                "shakeRange": 0.699999988079071,
+                "shakeTime": 1,
+                "extension": {
+                  "KDDPAEKEAPE": true,
+                  "baseCycle": 0.11999999731779099,
+                  "baseOnCamera": true,
+                  "cycleDamping": 0.11999999731779099,
+                  "rangeAttenuation": 0.5
+                },
+                "shakeDistance": 5
+              },
+              "doOffStage": false
+            }
+          ]
+        },
+        {
+          "$type": "RemoveModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "LoopEffect"
+        }
+      ],
+      "abilityName": "SceneObj_Activity_VennessaEventParkour_SpikeTrap_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ChangeTag",
+          "isAdd": true,
+          "canBeHandledOnRecover": true,
+          "tag": "VennessaParkour_SpikeTrap",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "LoopEffect"
+        }
+      ],
+      "modifiers": {
+        "FollowEff": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 2,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "predicates": [
+                {
+                  "$type": "ByEntityTypes",
+                  "target": "Target",
+                  "entityTypes": [
+                    "Avatar"
+                  ],
+                  "value": -1
+                }
+              ],
+              "modifierName": "FollowEff_Avatar"
+            },
+            {
+              "$type": "AttachModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "predicates": [
+                {
+                  "$type": "ByEntityTypes",
+                  "target": "Target",
+                  "entityTypes": [
+                    "Vehicle"
+                  ],
+                  "value": -1
+                }
+              ],
+              "modifierName": "FollowEff_Vehicle"
+            }
+          ],
+          "minus_one": -1
+        },
+        "FollowEff_Avatar": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 2,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_ArcShield_Hit_Avatar"
+            }
+          ],
+          "minus_one": -1
+        },
+        "FollowEff_Vehicle": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 2,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_ArcShield_Hit"
+            }
+          ],
+          "minus_one": -1
+        },
+        "LoopEffect": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_ArcShield_Destroy"
+            }
+          ],
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_ArcShield_Spawn"
+            }
+          ],
+          "minus_one": -1
+        },
+        "UNIQUE_VennessaParkour_SpikeTrap_VehicleDec": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "duration": 0.10000000149011612,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_IsDecByItem",
+              "doOffStage": false,
+              "value": 1
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_IsDecByItem",
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Unique"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "onKill": [
+        {
+          "$type": "FireEffect",
+          "canBeHandledOnRecover": true,
+          "born": {
+            "APKLAIJMEIL": {
+              "HHNLJKNBKPP": 180
+            },
+            "value": 10,
+            "direction": {
+              "maxAngle": 180
+            },
+            "onGroundRaycastUpDist": 2
+          },
+          "effectTempleteID": -1,
+          "actorIceSubHurtDelta": -1,
+          "scale": 1.399999976158142,
+          "doOffStage": false,
+          "effectPattern": "Eff_SceneObj_Accelerate_BUFFBall_Die"
+        }
+      ],
+      "onFieldEnter": [
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "target": "Vehicle",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "UNIQUE_VennessaParkour_SpeedBoost_VehicleAcc"
+        },
+        {
+          "$type": "RemoveModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "LoopEffect"
+        },
+        {
+          "$type": "KillSelf",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "configIdArray": [
+            73220007
+          ],
+          "doOffStage": false,
+          "killSelfType": "Normal"
+        }
+      ],
+      "abilityName": "SceneObj_Activity_VennessaEventParkour_SpeedBoost_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ChangeTag",
+          "isAdd": true,
+          "canBeHandledOnRecover": true,
+          "tag": "VennessaParkour_SpeedBoost",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "LoopEffect"
+        }
+      ],
+      "modifiers": {
+        "LoopEffect": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1.399999976158142,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_Accelerate_BUFFBall"
+            }
+          ],
+          "minus_one": -1
+        },
+        "UNIQUE_VennessaParkour_SpeedBoost_VehicleAcc": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "duration": 0.10000000149011612,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "ServerLuaCall",
+              "canBeHandledOnRecover": true,
+              "funcName": "SLC_VennessaParkour_GetItem",
+              "param1": 1,
+              "luaCallType": "CurGalleryControlGroup",
+              "actorIceSubHurtDelta": -1,
+              "paramNum": 1,
+              "doOffStage": false
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_IsAccByItem",
+              "doOffStage": false,
+              "value": 1
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_IsAccByItem",
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Unique"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "onKill": [
+        {
+          "$type": "SendEffectTrigger",
+          "canBeHandledOnRecover": true,
+          "parameter": "State",
+          "type": "Int",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "value": 201,
+          "enable": true,
+          "effectPattern": "Eff_SceneObj_Absorb_Coin_Loop"
+        },
+        {
+          "$type": "FireEffect",
+          "canBeHandledOnRecover": true,
+          "born": {
+            "APKLAIJMEIL": {
+              "HHNLJKNBKPP": 180
+            },
+            "value": 10,
+            "direction": {
+              "maxAngle": 180
+            },
+            "onGroundRaycastUpDist": 2
+          },
+          "effectTempleteID": -1,
+          "actorIceSubHurtDelta": -1,
+          "scale": 1,
+          "doOffStage": false,
+          "effectPattern": "Eff_SceneObj_Absorb_Coin_Die"
+        }
+      ],
+      "onFieldEnter": [
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "target": "Target",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "VennessaParkour_CoinMagnet_Buff"
+        },
+        {
+          "$type": "RemoveModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "LoopEffect"
+        },
+        {
+          "$type": "KillSelf",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "configIdArray": [
+            73220008
+          ],
+          "doOffStage": false,
+          "killSelfType": "Normal"
+        }
+      ],
+      "abilityName": "SceneObj_Activity_VennessaEventParkour_CoinMagnet_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ChangeTag",
+          "isAdd": true,
+          "canBeHandledOnRecover": true,
+          "tag": "VennessaParkour_CoinMagnet",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "LoopEffect"
+        }
+      ],
+      "modifiers": {
+        "LoopEffect": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_Absorb_Coin_Loop"
+            }
+          ],
+          "minus_one": -1
+        },
+        "UNIQUE_VennessaParkour_CoinMagnet_Buff": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "duration": 8,
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Team",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_VennessaParkour_CoinMagnetActive",
+              "doOffStage": false,
+              "predicates": [
+                {
+                  "$type": "ByNot",
+                  "target": "Target",
+                  "predicates": [
+                    {
+                      "$type": "ByTargetGlobalValue",
+                      "target": "Team",
+                      "key": "GV_IsFinalTrack",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "NDJFACCPAGC": [
+            {
+              "$type": "ServerLuaCall",
+              "canBeHandledOnRecover": true,
+              "funcName": "SLC_VennessaParkour_GetItem",
+              "param1": 2,
+              "luaCallType": "CurGalleryControlGroup",
+              "actorIceSubHurtDelta": -1,
+              "paramNum": 1,
+              "doOffStage": false
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Team",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_VennessaParkour_CoinMagnetActive",
+              "doOffStage": false,
+              "value": 1
+            },
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "attachPointTargetType": "Self",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "BodyCenter"
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1.399999976158142,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_Absorb_Coin_Modifier"
+            },
+            {
+              "$type": "SetEffectFollowPath",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "followPath": "BodyCenter",
+              "effectPattern": "Eff_SceneObj_Absorb_Coin_Modifier"
+            },
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "BodyCenter"
+              },
+              "effectTempleteID": -1,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_ExpandAccessCoin_02"
+            },
+            {
+              "$type": "SetEffectFollowPath",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "followPath": "BodyCenter",
+              "effectPattern": "Eff_SceneObj_Absorb_Coin_Modifier"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "onFieldEnter": [
+        {
+          "$type": "DIECJHJAMLF",
+          "successActions": [
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_VennessaEventParkour_Obstacle_01"
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_HasBeenHit",
+              "doOffStage": false,
+              "value": 1
+            },
+            {
+              "$type": "ApplyModifier",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "VennessaParkour_BreakObstacle_Success"
+            }
+          ],
+          "canBeHandledOnRecover": true,
+          "target": "Vehicle",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "MKAKLFHKJHI": [
+            {
+              "$type": "ByHasModifier",
+              "target": "Target",
+              "modifierName": "Vehicle_isAcc"
+            }
+          ],
+          "ONAJJJKDOOF": [
+            {
+              "$type": "DIECJHJAMLF",
+              "successActions": [
+                {
+                  "$type": "FireEffect",
+                  "canBeHandledOnRecover": true,
+                  "born": {
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "onGroundRaycastUpDist": 2
+                  },
+                  "effectTempleteID": -1,
+                  "actorIceSubHurtDelta": -1,
+                  "scale": 1,
+                  "doOffStage": false,
+                  "effectPattern": "Eff_SceneObj_VennessaEventParkour_Obstacle_02"
+                }
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "MKAKLFHKJHI": [
+                {
+                  "$type": "ByTargetGlobalValue",
+                  "key": "GV_HasBeenHit"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$type": "RemoveModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "LoopEffect"
+        },
+        {
+          "$type": "KillSelf",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "configIdArray": [
+            73220009
+          ],
+          "doOffStage": false,
+          "killSelfType": "Normal"
+        }
+      ],
+      "abilityName": "SceneObj_Activity_VennessaEventParkour_DestructibleObstacle_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ChangeTag",
+          "isAdd": true,
+          "canBeHandledOnRecover": true,
+          "tag": "VennessaParkour_DestructibleObstacle",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false
+        },
+        {
+          "$type": "SetGlobalValueV2",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "key": "GV_HasBeenHit",
+          "doOffStage": false
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "LoopEffect"
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "CheckHitByVehicle"
+        }
+      ],
+      "modifiers": {
+        "CheckHitByVehicle": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "onBeingHit": [
+            {
+              "$type": "DIECJHJAMLF",
+              "successActions": [
+                {
+                  "$type": "FireEffect",
+                  "canBeHandledOnRecover": true,
+                  "born": {
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "onGroundRaycastUpDist": 2
+                  },
+                  "effectTempleteID": -1,
+                  "actorIceSubHurtDelta": -1,
+                  "scale": 1,
+                  "doOffStage": false,
+                  "effectPattern": "Eff_SceneObj_VennessaEventParkour_Obstacle_01"
+                },
+                {
+                  "$type": "SetGlobalValueV2",
+                  "canBeHandledOnRecover": true,
+                  "actorIceSubHurtDelta": -1,
+                  "key": "GV_HasBeenHit",
+                  "doOffStage": false,
+                  "value": 1
+                },
+                {
+                  "$type": "ApplyModifier",
+                  "canBeHandledOnRecover": true,
+                  "target": "Vehicle",
+                  "actorIceSubHurtDelta": -1,
+                  "doOffStage": false,
+                  "modifierName": "VennessaParkour_BreakObstacle_Success"
+                },
+                {
+                  "$type": "RemoveModifier",
+                  "canBeHandledOnRecover": true,
+                  "actorIceSubHurtDelta": -1,
+                  "doOffStage": false,
+                  "modifierName": "LoopEffect"
+                },
+                {
+                  "$type": "KillSelf",
+                  "canBeHandledOnRecover": true,
+                  "actorIceSubHurtDelta": -1,
+                  "configIdArray": [
+                    73220009
+                  ],
+                  "doOffStage": false,
+                  "killSelfType": "Normal"
+                }
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "MKAKLFHKJHI": [
+                {
+                  "$type": "ByAttackTags",
+                  "attackTags": [
+                    "VennessaEvent_VehicleAttack"
+                  ],
+                  "target": "Target"
+                }
+              ]
+            }
+          ],
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "LoopEffect": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_ArcTarget_Appear"
+            }
+          ],
+          "minus_one": -1
+        },
+        "UNIQUE_VennessaParkour_BreakObstacle_Success": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "duration": 0.10000000149011612,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "ServerLuaCall",
+              "canBeHandledOnRecover": true,
+              "isTarget": true,
+              "funcName": "SLC_VennessaParkour_BreakObstacle",
+              "IFLMIMGJFDC": "Vehicle",
+              "luaCallType": "CurGalleryControlGroup",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_BreakObstacle_Success",
+              "doOffStage": false,
+              "value": 1
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_BreakObstacle_Success",
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Unique"
+        },
+        "UNIQUE_VennessaParkour_BreakObstacle_VehicleDec": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "duration": 0.10000000149011612,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_IsDecByItem",
+              "doOffStage": false,
+              "value": 1
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_IsDecByItem",
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Unique"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "__unk_Q2982101340": [
+        "SGV_IsEndingCoin"
+      ],
+      "onFieldEnter": [
+        {
+          "$type": "DIECJHJAMLF",
+          "successActions": [
+            {
+              "$type": "ApplyModifier",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "VennessaParkour_Coin_VehicleGetCoin"
+            },
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_GlideChampCoin_Hit_NewAudio"
+            },
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "attachPointTargetType": "Self",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "$type": "ConfigDirectionByLookAtEntity",
+                  "maxAngle": 180,
+                  "namedTransform": "BodyCenter"
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "RootNode"
+              },
+              "effectTempleteID": -1,
+              "target": "Other",
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "predicates": [
+                {
+                  "$type": "ByTargetGlobalValue",
+                  "target": "Team",
+                  "key": "GV_VennessaParkour_CoinMagnetActive",
+                  "value": 1
+                }
+              ],
+              "effectPattern": "Eff_SceneObj_Parkour_Coin_Trail"
+            },
+            {
+              "$type": "RemoveModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "CoinManager"
+            },
+            {
+              "$type": "KillSelf",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "configIdArray": [
+                73220011
+              ],
+              "doOffStage": false,
+              "killSelfType": "Normal"
+            }
+          ],
+          "canBeHandledOnRecover": true,
+          "target": "Other",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "MKAKLFHKJHI": [
+            {
+              "$type": "ByHasModifier",
+              "modifierName": "ShowCoin"
+            }
+          ]
+        }
+      ],
+      "abilityName": "SceneObj_Activity_VennessaEventParkour_Coin_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ChangeTag",
+          "isAdd": true,
+          "canBeHandledOnRecover": true,
+          "tag": "VennessaParkour_Coin",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "CoinManager"
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "CoinMagnetRangeWatcher"
+        }
+      ],
+      "modifiers": {
+        "CoinMagnetRange": {
+          "modifierMixins": [
+            {
+              "$type": "OverrideTriggerParamMixin",
+              "LKEEIOFIMMG": [
+                {
+                  "$type": "FMIHNADBKBF",
+                  "namedTransform": "Trigger",
+                  "sceneID": 6
+                }
+              ],
+              "actorIceSubHurtDelta": -1
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "CHLAAPFEPCE",
+              "canBeHandledOnRecover": true,
+              "transformNames": [
+                "Trigger"
+              ],
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "CHLAAPFEPCE",
+              "canBeHandledOnRecover": true,
+              "setEnable": true,
+              "transformNames": [
+                "Trigger"
+              ],
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1
+        },
+        "CoinMagnetRangeWatcher": {
+          "modifierMixins": [
+            {
+              "$type": "AttachModifierToGlobalValueMixin",
+              "gvInTalk": true,
+              "removeAppliedModifier": true,
+              "BHOPIMCBHNH": true,
+              "DMMGGANFIBI": true,
+              "globalValueKey": "GV_VennessaParkour_CoinMagnetActive",
+              "globalValueTarget": "Team",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "NormalPickupRange",
+                "CoinMagnetRange"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                1.5
+              ],
+              "MCKDGMIPCGB": true,
+              "MHDNFIFFBLJ": true
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "CoinManager": {
+          "modifierMixins": [
+            {
+              "$type": "AttachModifierToSelfGlobalValueMixin",
+              "removeAppliedModifier": true,
+              "enable": true,
+              "globalValueKey": "SGV_IsEndingCoin",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "ShowCoin",
+                "CoinVisibleManager"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                1.5
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "CoinVisibleManager": {
+          "modifierMixins": [
+            {
+              "$type": "AttachModifierToGlobalValueMixin",
+              "gvInTalk": true,
+              "removeAppliedModifier": true,
+              "BHOPIMCBHNH": true,
+              "DMMGGANFIBI": true,
+              "globalValueKey": "GV_IsFinalTrack",
+              "globalValueTarget": "Team",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "HideCoin",
+                "ShowCoin"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                1.5
+              ],
+              "MCKDGMIPCGB": true,
+              "MHDNFIFFBLJ": true
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "HideCoin": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "NormalPickupRange": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "CHLAAPFEPCE",
+              "canBeHandledOnRecover": true,
+              "transformNames": [
+                "Trigger"
+              ],
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "CHLAAPFEPCE",
+              "canBeHandledOnRecover": true,
+              "setEnable": true,
+              "transformNames": [
+                "Trigger"
+              ],
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1
+        },
+        "ShowCoin": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1.399999976158142,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_UGC_TriathlonCoin_02"
+            }
+          ],
+          "minus_one": -1
+        },
+        "VennessaParkour_Coin_VehicleGetCoin": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 0.10000000149011612,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "ServerLuaCall",
+              "canBeHandledOnRecover": true,
+              "isTarget": true,
+              "funcName": "SLC_VennessaParkour_GainCoin",
+              "IFLMIMGJFDC": "Vehicle",
+              "luaCallType": "CurGalleryControlGroup",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_AddVelocityProgress_Coin",
+              "doOffStage": false,
+              "value": 1
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "target": "Vehicle",
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_AddVelocityProgress_Coin",
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "abilityName": "Vehicle_Activity_VennessaEventParkour_Pickup",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "SetGlobalValueV2",
+          "canBeHandledOnRecover": true,
+          "target": "Team",
+          "actorIceSubHurtDelta": -1,
+          "key": "GV_VennessaParkour_CoinMagnetActive",
+          "doOffStage": false
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "Collector"
+        }
+      ],
+      "modifiers": {
+        "Collector": {
+          "modifierMixins": [
+            {
+              "$type": "EntityTriggerMixin",
+              "trigger": {
+                "$type": "MMJLMIBGMPF",
+                "shapeName": "SphereR1",
+                "GGIHLEMLIGN": "InterTarget"
+              },
+              "attachPoint": "RootNode",
+              "actorIceSubHurtDelta": -1,
+              "triggerName": "VennessaParkour_Collector_LCTri",
+              "NAAMOCOLBEG": "UpdateInFixedTick"
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "abilityName": "Team_Activity_VennessaEventParkour",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "VennessaParkour_Team_Handler"
+        }
+      ],
+      "modifiers": {
+        "VennessaParkour_Team_Handler": {
+          "modifierMixins": [
+            {
+              "$type": "DoActionOnGlobalValueChangeMixin",
+              "gvInTalk": true,
+              "globalValueKey": "GV_IsFinalTrack",
+              "actorIceSubHurtDelta": -1,
+              "actions": [
+                {
+                  "$type": "CopyGlobalValue",
+                  "srcTarget": "Team",
+                  "canBeHandledOnRecover": true,
+                  "srcKey": "GV_IsFinalTrack",
+                  "actorIceSubHurtDelta": -1,
+                  "doOffStage": false,
+                  "dstKey": "GV_VennessaParkour_CoinMagnetActive"
+                }
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_IsFinalTrack",
+              "doOffStage": false
+            },
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_IsFinalQte",
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilityName": "SceneObj_Activity_VennessaEventParkour_FinishDetect_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      }
+    }
+  },
+  {
+    "Default": {
+      "__unk_Q2982101340": [
+        "SGV_Init_Progress"
+      ],
+      "abilityName": "SceneObj_Activity_VennessaEventParkour_ArcLight_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "EndingQTE_Watcher"
+        }
+      ],
+      "modifiers": {
+        "DefaultState": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetMaterialParamFloatByTransform",
+              "canBeHandledOnRecover": true,
+              "matName": "ArcLightMat",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "patternName": "_CusGrowProcess",
+              "enable": true,
+              "value": "SGV_Init_Progress"
+            }
+          ],
+          "minus_one": -1
+        },
+        "EndingQTE_Watcher": {
+          "modifierMixins": [
+            {
+              "$type": "AttachModifierToGlobalValueMixin",
+              "gvInTalk": true,
+              "removeAppliedModifier": true,
+              "BHOPIMCBHNH": true,
+              "DMMGGANFIBI": true,
+              "globalValueKey": "GV_IsFinalTrack",
+              "globalValueTarget": "Team",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "DefaultState",
+                "FinalTrackState"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                1.5
+              ],
+              "MCKDGMIPCGB": true,
+              "MHDNFIFFBLJ": true
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "FinalTrackState": {
+          "modifierMixins": [
+            {
+              "$type": "AttachModifierToGlobalValueMixin",
+              "gvInTalk": true,
+              "removeAppliedModifier": true,
+              "BHOPIMCBHNH": true,
+              "DMMGGANFIBI": true,
+              "globalValueKey": "SGV_CurrentLevel",
+              "globalValueTarget": "Team",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "level_1",
+                "level_2",
+                "level_3",
+                "level_4",
+                "level_5",
+                "level_6"
+              ],
+              "valueSteps": [
+                0.5,
+                1.5,
+                2.5,
+                3.5,
+                4.5,
+                5.5,
+                6.5
+              ],
+              "MCKDGMIPCGB": true,
+              "MHDNFIFFBLJ": true
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "level_1": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetMaterialParamFloatByTransform",
+              "lerpTime": 8,
+              "canBeHandledOnRecover": true,
+              "matName": "ArcLightMat",
+              "useCurve": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "patternName": "_CusGrowProcess",
+              "enable": true,
+              "lerpCurveIndex": 28,
+              "value": 1
+            }
+          ],
+          "minus_one": -1
+        },
+        "level_2": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetMaterialParamFloatByTransform",
+              "lerpTime": 8.5,
+              "canBeHandledOnRecover": true,
+              "matName": "ArcLightMat",
+              "useCurve": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "patternName": "_CusGrowProcess",
+              "enable": true,
+              "lerpCurveIndex": 28,
+              "value": 1
+            }
+          ],
+          "minus_one": -1
+        },
+        "level_3": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetMaterialParamFloatByTransform",
+              "lerpTime": 8,
+              "canBeHandledOnRecover": true,
+              "matName": "ArcLightMat",
+              "useCurve": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "patternName": "_CusGrowProcess",
+              "enable": true,
+              "lerpCurveIndex": 28,
+              "value": 1
+            }
+          ],
+          "minus_one": -1
+        },
+        "level_4": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetMaterialParamFloatByTransform",
+              "lerpTime": 8,
+              "canBeHandledOnRecover": true,
+              "matName": "ArcLightMat",
+              "useCurve": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "patternName": "_CusGrowProcess",
+              "enable": true,
+              "lerpCurveIndex": 28,
+              "value": 1
+            }
+          ],
+          "minus_one": -1
+        },
+        "level_5": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetMaterialParamFloatByTransform",
+              "lerpTime": 9,
+              "canBeHandledOnRecover": true,
+              "matName": "ArcLightMat",
+              "useCurve": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "patternName": "_CusGrowProcess",
+              "enable": true,
+              "lerpCurveIndex": 28,
+              "value": 1
+            }
+          ],
+          "minus_one": -1
+        },
+        "level_6": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetMaterialParamFloatByTransform",
+              "lerpTime": 8.800000190734863,
+              "canBeHandledOnRecover": true,
+              "matName": "ArcLightMat",
+              "useCurve": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "patternName": "_CusGrowProcess",
+              "enable": true,
+              "lerpCurveIndex": 28,
+              "value": 1
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilityMixins": [
+        {
+          "$type": "AttachModifierToGlobalValueMixin",
+          "gvInTalk": true,
+          "removeAppliedModifier": true,
+          "BHOPIMCBHNH": true,
+          "DMMGGANFIBI": true,
+          "globalValueKey": "GV_IsFinalCurve",
+          "globalValueTarget": "Team",
+          "actorIceSubHurtDelta": -1,
+          "modifierNameSteps": [
+            "DefaultState",
+            "FinalCurveState"
+          ],
+          "valueSteps": [
+            -0.5,
+            0.5,
+            1.5
+          ],
+          "MCKDGMIPCGB": true,
+          "MHDNFIFFBLJ": true
+        }
+      ],
+      "abilityName": "SceneObj_Activity_VennessaEventParkour_ArcLightFinishEffect_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "EffHandler"
+        }
+      ],
+      "modifiers": {
+        "DefaultState": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "EffHandler": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_Stages_ArclineGapItem_ColorfulEnter_Width"
+            }
+          ],
+          "minus_one": -1
+        },
+        "FinalCurveState": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SendEffectTrigger",
+              "canBeHandledOnRecover": true,
+              "parameter": "State",
+              "type": "Int",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "value": 201,
+              "effectPattern": "Eff_SceneObj_Stages_ArclineGapItem_ColorfulEnter_Width"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  }
+]

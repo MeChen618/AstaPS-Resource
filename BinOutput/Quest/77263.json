@@ -1,0 +1,205 @@
+{
+  "chapterId": 10305,
+  "HGFFNBIGPJK": true,
+  "showRedPoint": true,
+  "rewardIdList": [
+    177263
+  ],
+  "series": 77259,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_ALL",
+  "titleTextMapHash": 1102730023,
+  "descTextMapHash": 665736742,
+  "preloadLuaList": [
+    "10168470099280554980"
+  ],
+  "activeMode": "PLAY_MODE_SINGLE",
+  "type": "WQ",
+  "id": 77263,
+  "LCBNMMFPDFH": true,
+  "subQuests": [
+    {
+      "subId": 7726301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7726301,
+            0
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INIT_TIME_VAR",
+          "param": [
+            "1"
+          ]
+        }
+      ],
+      "order": 1,
+      "descTextMapHash": 1825287964,
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "mainId": 77263
+    },
+    {
+      "subId": 7726302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_REFRESH_POLICY",
+          "param": [
+            77263,
+            1
+          ],
+          "param_str": "200007"
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "1162",
+            "201162013,7"
+          ]
+        }
+      ],
+      "order": 2,
+      "descTextMapHash": 3653631500,
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "mainId": 77263
+    },
+    {
+      "subId": 7726303,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7726301,
+            0
+          ]
+        }
+      ],
+      "order": 3,
+      "descTextMapHash": 264346436,
+      "isRewind": true,
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[1162_229:17.855,0.062,134.297,0.000,255.993,0.000]"
+        ],
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "guideScene": 1162
+      },
+      "exclusivePlaceList": [
+        11620001
+      ],
+      "mainId": 77263
+    },
+    {
+      "subId": 7726304,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7726302,
+            0
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "1162",
+            "201162013,8"
+          ]
+        }
+      ],
+      "order": 4,
+      "descTextMapHash": 816636452,
+      "finishParent": true,
+      "npcId": [
+        1338,
+        17532,
+        1312,
+        3533
+      ],
+      "isRewind": true,
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "17532"
+        ],
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "guideScene": 1158
+      },
+      "exclusivePlaceList": [
+        11580003
+      ],
+      "mainId": 77263
+    }
+  ],
+  "talks": [
+    {
+      "questId": 77263,
+      "heroTalk": "TALK_HERO_MAIN",
+      "beginCond": [
+        {
+          "param": [
+            "7726303",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "DBPEFKMHJKI": true,
+      "priority": 5,
+      "forceNpcNotDestroy": true,
+      "initDialog": 772630101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "INLGCHGADBO": true,
+      "id": 7726301,
+      "assetIndex": "15328929724874129525",
+      "npcId": [
+        1005
+      ]
+    },
+    {
+      "questId": 77263,
+      "heroTalk": "TALK_HERO_MAIN",
+      "beginCond": [
+        {
+          "param": [
+            "7726304",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "DBPEFKMHJKI": true,
+      "priority": 5,
+      "forceNpcNotDestroy": true,
+      "initDialog": 772630201,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "INLGCHGADBO": true,
+      "id": 7726302,
+      "assetIndex": "9485274893690540765",
+      "npcId": [
+        1312,
+        1338,
+        17532
+      ]
+    }
+  ],
+  "forcePreloadLuaList": [
+    "5912116586598539386"
+  ],
+  "luaPath": "Actor/Quest/WQ77263"
+}

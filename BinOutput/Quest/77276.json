@@ -1,0 +1,166 @@
+{
+  "forcePreloadLuaList": [
+    "3536873646549846763"
+  ],
+  "showType": "QUEST_HIDDEN",
+  "activeMode": "PLAY_MODE_SINGLE",
+  "luaPath": "Actor/Quest/WQ77276",
+  "rewardIdList": [
+    177276
+  ],
+  "type": "WQ",
+  "talks": [
+    {
+      "forceNpcNotDestroy": true,
+      "initDialog": 772760101,
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_SINGLE",
+      "questId": 77276,
+      "assetIndex": "13184795213844632885",
+      "priority": 1,
+      "npcId": [
+        3633
+      ],
+      "beginCondComb": "LOGIC_AND",
+      "id": 7727601,
+      "beginCond": [
+        {
+          "param": [
+            "7727603",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        },
+        {
+          "param": [
+            "7727603"
+          ],
+          "type": "QUEST_COND_ITEM_GIVING_ACTIVED"
+        }
+      ]
+    },
+    {
+      "forceNpcNotDestroy": true,
+      "initDialog": 772760201,
+      "beginWay": "TALK_BEGIN_AUTO",
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_SINGLE",
+      "questId": 77276,
+      "assetIndex": "3187641847719747158",
+      "priority": 4,
+      "npcId": [
+        3633
+      ],
+      "freeStyleList": [
+        1060
+      ],
+      "id": 7727602,
+      "beginCond": [
+        {
+          "param": [
+            "7727604",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "titleTextMapHash": 52104863,
+  "descTextMapHash": 4248859502,
+  "id": 77276,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7727601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7727601,
+            0
+          ]
+        }
+      ],
+      "mainId": 77276,
+      "descTextMapHash": 548924340
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133721064"
+          ]
+        }
+      ],
+      "subId": 7727602,
+      "finishCond": [
+        {
+          "param_str": "Q7727602Suc",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77276,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133721064"
+          ]
+        }
+      ],
+      "descTextMapHash": 347143700
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7727603,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7727603,
+            0
+          ]
+        }
+      ],
+      "mainId": 77276,
+      "descTextMapHash": 3689408140
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7727604,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7727602,
+            0
+          ]
+        }
+      ],
+      "mainId": 77276,
+      "descTextMapHash": 1966167604,
+      "finishParent": true
+    }
+  ],
+  "preloadLuaList": [
+    "1499224433562421834"
+  ]
+}

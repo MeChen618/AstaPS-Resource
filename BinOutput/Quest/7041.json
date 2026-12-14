@@ -1,0 +1,59 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "luaPath": "Actor/Quest/AQ7041",
+  "showRedPoint": true,
+  "HGFFNBIGPJK": true,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_ALL",
+  "id": 7041,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 704101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            702324,
+            3
+          ]
+        }
+      ],
+      "mainId": 7041
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 704102,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            704102,
+            0
+          ]
+        }
+      ],
+      "mainId": 7041,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_CHANGE_MAP_AREA_STATE",
+          "param": [
+            "154",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_CHANGE_MAP_AREA_STATE",
+          "param": [
+            "155",
+            "0"
+          ]
+        }
+      ],
+      "finishParent": true
+    }
+  ]
+}

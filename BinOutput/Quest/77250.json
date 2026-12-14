@@ -1,0 +1,134 @@
+{
+  "luaPath": "Actor/Quest/WQ77250",
+  "type": "WQ",
+  "talks": [
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 772501201,
+      "performCfg": "QuestDialogue/WQ/Snezhnaya_77250/Q7725012",
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77250,
+      "assetIndex": "13482008814833131284",
+      "priority": 5,
+      "npcId": [
+        22441
+      ],
+      "param": [
+        "[3_19413:9975.383,-315.543,4457.160,0.000,56.755,0.000]",
+        "[3_19414:9976.439,-315.543,4458.367,0.000,237.548,0.000]"
+      ],
+      "id": 7725012,
+      "beginCond": [
+        {
+          "param": [
+            "7725001",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    },
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 772501301,
+      "performCfg": "QuestDialogue/WQ/Snezhnaya_77250/Q7725013",
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77250,
+      "assetIndex": "36205204772888600",
+      "priority": 5,
+      "npcId": [
+        22442
+      ],
+      "param": [
+        "[3_19416:10068.750,-294.708,4535.308]",
+        "[3_19417:10068.670,-294.708,4537.875,0.000,195.065,0.000]"
+      ],
+      "id": 7725013,
+      "beginCond": [
+        {
+          "param": [
+            "7725002",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "chapterId": 10280,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "titleTextMapHash": 397935247,
+  "descTextMapHash": 755057406,
+  "id": 77250,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "22441"
+        ]
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7725001,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7725012,
+            0
+          ]
+        }
+      ],
+      "mainId": 77250,
+      "npcId": [
+        22441
+      ],
+      "descTextMapHash": 3140854652
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "22442"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7725002,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7725013,
+            0
+          ]
+        }
+      ],
+      "mainId": 77250,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133723293"
+          ]
+        }
+      ],
+      "npcId": [
+        22442
+      ],
+      "descTextMapHash": 2439303836,
+      "finishParent": true
+    }
+  ]
+}

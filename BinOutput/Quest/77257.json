@@ -1,0 +1,281 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "luaPath": "Actor/Quest/WQ77257",
+  "type": "WQ",
+  "talks": [
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 772570101,
+      "nextTalks": [
+        7725702,
+        7725703
+      ],
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77257,
+      "assetIndex": "9005083426533890455",
+      "priority": 5,
+      "npcId": [
+        22893
+      ],
+      "beginCondComb": "LOGIC_AND",
+      "finishExec": [
+        {
+          "type": "TALK_EXEC_SET_QUEST_VAR",
+          "param": [
+            "0",
+            "1",
+            "77257"
+          ]
+        }
+      ],
+      "id": 7725701,
+      "beginCond": [
+        {
+          "param": [
+            "7725701",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        },
+        {
+          "param": [
+            "0",
+            "0",
+            "77257"
+          ],
+          "type": "QUEST_COND_QUEST_VAR_EQUAL"
+        }
+      ]
+    },
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 772570201,
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77257,
+      "assetIndex": "5005839000688913941",
+      "priority": 5,
+      "npcId": [
+        22893
+      ],
+      "id": 7725702
+    },
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 772570301,
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77257,
+      "assetIndex": "17799847922108516638",
+      "priority": 5,
+      "npcId": [
+        22893
+      ],
+      "id": 7725703
+    },
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 772570401,
+      "nextTalks": [
+        7725705,
+        7725706
+      ],
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77257,
+      "assetIndex": "11888197800678009032",
+      "priority": 5,
+      "npcId": [
+        22893
+      ],
+      "beginCondComb": "LOGIC_AND",
+      "id": 7725704,
+      "beginCond": [
+        {
+          "param": [
+            "7725701",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        },
+        {
+          "param": [
+            "0",
+            "1",
+            "77257"
+          ],
+          "type": "QUEST_COND_QUEST_VAR_EQUAL"
+        }
+      ]
+    },
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 772570501,
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77257,
+      "assetIndex": "14213375768084014881",
+      "priority": 5,
+      "npcId": [
+        22893
+      ],
+      "id": 7725705
+    },
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 772570601,
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77257,
+      "assetIndex": "16051067448858616920",
+      "priority": 5,
+      "npcId": [
+        22893
+      ],
+      "id": 7725706
+    },
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 772570701,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77257,
+      "assetIndex": "13479423938281080865",
+      "priority": 5,
+      "npcId": [
+        22893
+      ],
+      "id": 7725707,
+      "beginCond": [
+        {
+          "param": [
+            "7725703",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "titleTextMapHash": 2351507311,
+  "descTextMapHash": 577505814,
+  "id": 77257,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7725701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7725702,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7725705,
+            0
+          ]
+        }
+      ],
+      "mainId": 77257,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133721049"
+          ]
+        }
+      ],
+      "descTextMapHash": 1488165716
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7725701"
+          ]
+        }
+      ],
+      "subId": 7725702,
+      "finishCond": [
+        {
+          "param_str": "Q7725702",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "Q7725701",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77257,
+      "descTextMapHash": 4036725348
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_19238:9910.375,-330.651,4506.938,0.000,274.554,0.000]"
+        ]
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7725703,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7725707,
+            0
+          ]
+        }
+      ],
+      "mainId": 77257,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7725701",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 4043604660,
+      "finishParent": true
+    }
+  ]
+}

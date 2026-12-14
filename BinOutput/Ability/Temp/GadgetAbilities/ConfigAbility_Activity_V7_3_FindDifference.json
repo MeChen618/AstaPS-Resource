@@ -1,0 +1,520 @@
+[
+  {
+    "Default": {
+      "abilityName": "SceneObj_Activity_FindDifference_CurveCamera_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "CurveCamera"
+        }
+      ],
+      "modifiers": {
+        "CurveCamera": {
+          "modifierMixins": [
+            {
+              "$type": "PFNHHDJLJPI",
+              "CFOEJNKMOLL": 20,
+              "EHOJPBOAOPH": "MoveNode",
+              "KLPEDIKDFNM": true,
+              "COFOKMEMHGA": "gv_CurveProgress",
+              "actorIceSubHurtDelta": -1,
+              "KMOMDPBMDJF": true,
+              "normalizedRange": [
+                0,
+                1
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilityName": "SceneObj_Activity_FindDifference_DiffObj_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "GV_Highlight_Listener"
+        }
+      ],
+      "modifiers": {
+        "GV_Highlight_Listener": {
+          "modifierMixins": [
+            {
+              "$type": "AttachModifierToSelfGlobalValueMixin",
+              "removeAppliedModifier": true,
+              "enable": true,
+              "globalValueKey": "gv_Highlight",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "No_Highligt",
+                "Highlight"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                1.5
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "Highlight": {
+          "modifierMixins": [
+            {
+              "$type": "ShaderStateMachineSwitchMixin",
+              "value": 0.5,
+              "GBNJGIDPFPK": 1,
+              "actorIceSubHurtDelta": -1,
+              "LPMBCOFEEFM": -1
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "DIECJHJAMLF",
+              "successActions": [
+                {
+                  "$type": "AttachEffect",
+                  "canBeHandledOnRecover": true,
+                  "born": {
+                    "$type": "ConfigBornByAttachPoint",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "attachPointName": "EffNode"
+                  },
+                  "effectTempleteID": -1,
+                  "actorIceSubHurtDelta": -1,
+                  "scale": 1,
+                  "doOffStage": false,
+                  "effectPattern": "Eff_SceneObj_SpotDifference_Doodle_01"
+                }
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "MKAKLFHKJHI": [
+                {
+                  "$type": "ILMHBGFOAJN",
+                  "configIdArray": [
+                    73220030
+                  ]
+                }
+              ]
+            }
+          ],
+          "minus_one": -1
+        },
+        "No_Highligt": {
+          "modifierMixins": [
+            {
+              "$type": "ShaderStateMachineSwitchMixin",
+              "value": 1,
+              "actorIceSubHurtDelta": -1,
+              "LPMBCOFEEFM": -1
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilityName": "SceneObj_Activity_FindDifference_Hint_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "GV_Hint_Listener"
+        }
+      ],
+      "modifiers": {
+        "GV_Hint_Listener": {
+          "modifierMixins": [
+            {
+              "$type": "AttachModifierToSelfGlobalValueMixin",
+              "removeAppliedModifier": true,
+              "enable": true,
+              "globalValueKey": "gv_TriggerHint",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "Hint_Active_Modifier"
+              ],
+              "valueSteps": [
+                0.5,
+                1.5
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "Hint_Active_Modifier": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 10,
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "SetGlobalValue",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "gv_TriggerHint",
+              "doOffStage": false
+            }
+          ],
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_SpotDifference_HintEff_01"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "abilityName": "Team_Activity_HideAvatar",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "target": "Team",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": true,
+          "modifierName": "UNIQUE_Activity_HideAvatar_Handler"
+        }
+      ],
+      "modifiers": {
+        "UNIQUE_Activity_HideAvatar": {
+          "modifierMixins": [
+            {
+              "$type": "EntityInVisibleMixin",
+              "actorIceSubHurtDelta": -1,
+              "disableAudio": true,
+              "AAHPKGHIPPG": {
+                "EAEPMBENPPN": true
+              },
+              "MEKILONEGAD": true,
+              "reason": "Gallary"
+            }
+          ],
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "state": "DenyLockOn",
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "EnablePushColliderName",
+              "pushColliderNames": [
+                "MoveCollider"
+              ],
+              "canBeHandledOnRecover": true,
+              "setEnable": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "EnablePushColliderName",
+              "pushColliderNames": [
+                "PushCollider"
+              ],
+              "canBeHandledOnRecover": true,
+              "setEnable": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "EnablePushColliderName",
+              "pushColliderNames": [
+                "PushColliderExtra"
+              ],
+              "canBeHandledOnRecover": true,
+              "setEnable": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "EnableHDMesh",
+              "canBeHandledOnRecover": true,
+              "CMLACHNABKA": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "hdMeshKey": "Default"
+            },
+            {
+              "$type": "EnableHitBoxByName",
+              "hitBoxNames": [
+                "HitBox",
+                "HitBox_Skill"
+              ],
+              "canBeHandledOnRecover": true,
+              "setEnable": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true
+            }
+          ],
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "modifierName": "UNIQUE_Activity_HideAvatar_Immobilize"
+            },
+            {
+              "$type": "AttachModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "modifierName": "UNIQUE_Activity_HideAvatar_Invincible"
+            },
+            {
+              "$type": "AttachModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "modifierName": "UNIQUE_Activity_HideAvatar_IsGhost"
+            },
+            {
+              "$type": "AttachModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true,
+              "modifierName": "UNIQUE_Activity_HideAvatar_IsGhostToAllied"
+            },
+            {
+              "$type": "EnablePushColliderName",
+              "pushColliderNames": [
+                "MoveCollider"
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "EnablePushColliderName",
+              "pushColliderNames": [
+                "PushCollider"
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "EnablePushColliderName",
+              "pushColliderNames": [
+                "PushColliderExtra"
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "EnableHDMesh",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "hdMeshKey": "Default"
+            },
+            {
+              "$type": "EnableHitBoxByName",
+              "hitBoxNames": [
+                "HitBox",
+                "HitBox_Skill"
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": true
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Unique"
+        },
+        "UNIQUE_Activity_HideAvatar_Handler": {
+          "modifierMixins": [
+            {
+              "$type": "CurLocalAvatarMixinV2",
+              "CEMHBBDAIOO": true,
+              "actorIceSubHurtDelta": -1,
+              "modifierName": "UNIQUE_Activity_HideAvatar"
+            }
+          ],
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1,
+          "stacking": "Unique"
+        },
+        "UNIQUE_Activity_HideAvatar_Immobilize": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "state": "ElementDeadTime",
+          "IAKPBCLBNKF": -1,
+          "properties": {
+            "Animator_MoveSpeedRatio": -1,
+            "Animator_OverallSpeedRatioMultiplied": 0
+          },
+          "minus_one": -1,
+          "stacking": "Unique"
+        },
+        "UNIQUE_Activity_HideAvatar_Invincible": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "state": "LockHP",
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1,
+          "stacking": "Unique"
+        },
+        "UNIQUE_Activity_HideAvatar_IsGhost": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "state": "IsGhostToEnemy",
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1,
+          "stacking": "Unique"
+        },
+        "UNIQUE_Activity_HideAvatar_IsGhostToAllied": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "state": "IsGhostToAllied",
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1,
+          "stacking": "Unique"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilityName": "SpotDifference_Decoration_Stage2_11",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "EffHandler"
+        }
+      ],
+      "modifiers": {
+        "EffHandler": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "attachPointTargetType": "Self",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "EffNode"
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_SpotDifference_WaterBox_01"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  }
+]

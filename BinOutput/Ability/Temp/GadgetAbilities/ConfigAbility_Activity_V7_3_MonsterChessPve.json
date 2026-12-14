@@ -1,0 +1,1219 @@
+[
+  {
+    "Default": {
+      "onFieldEnter": [
+        {
+          "$type": "DIECJHJAMLF",
+          "successActions": [
+            {
+              "$type": "ApplyModifier",
+              "canBeHandledOnRecover": true,
+              "target": "Target",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "UNIQUE_BindTrap_Trap"
+            },
+            {
+              "$type": "KillSelf",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "configIdArray": [
+                73220017,
+                73220098
+              ],
+              "doOffStage": false,
+              "killSelfType": "Normal"
+            }
+          ],
+          "canBeHandledOnRecover": true,
+          "target": "Target",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "MKAKLFHKJHI": [
+            {
+              "$type": "ByEntityTypes",
+              "target": "Target",
+              "entityTypes": [
+                "Monster",
+                "Partner"
+              ],
+              "value": -1
+            },
+            {
+              "$type": "ByIsTargetCamp",
+              "target": "Target",
+              "campTargetType": "Enemy"
+            }
+          ]
+        }
+      ],
+      "abilitySpecials": {
+        "BindTrap_DamageExtra": 904
+      },
+      "abilityName": "SceneObj_Level_Property_Ani_Prop_MonsterChessPve_BindTrap_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "BindTrap_EffectHandler"
+        }
+      ],
+      "modifiers": {
+        "BindTrap_EffectHandler": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_TowerTrap_01"
+            }
+          ],
+          "minus_one": -1
+        },
+        "UNIQUE_BindTrap_Trap": {
+          "isLimitedProperties": true,
+          "isUnique": true,
+          "elementDurability": 100,
+          "duration": 5,
+          "IAKPBCLBNKF": -1,
+          "properties": {
+            "Animator_MoveSpeedRatio": -1,
+            "Animator_OverallSpeedRatioMultiplied": 0
+          },
+          "NDJFACCPAGC": [
+            {
+              "$type": "DamageByAttackValue",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "attackInfo": {
+                "attenuationGroup": "default",
+                "HBOOKFMCODC": {
+                  "BPIJOAMNKIH": {
+                    "value": 1,
+                    "GGOHGMFHHEC": true
+                  },
+                  "onHitEffectName": "default"
+                },
+                "hitPattern": {
+                  "BPIJOAMNKIH": {
+                    "value": 1,
+                    "GGOHGMFHHEC": true
+                  },
+                  "hitImpulseType": "LV1",
+                  "hitHaltTimeScale": 0.05000000074505806,
+                  "onHitEffectName": "default"
+                },
+                "attackProperty": {
+                  "damageExtra": "BindTrap_DamageExtra",
+                  "enBreak": 30,
+                  "attackType": "Default",
+                  "elementRank": 1
+                },
+                "cameraShake": {
+                  "extension": {
+                    "baseCycle": 0.11999999731779099,
+                    "baseOnCamera": true,
+                    "cycleDamping": 0.11999999731779099,
+                    "rangeAttenuation": 0.5
+                  },
+                  "shakeDistance": 20
+                },
+                "INKGMIHAPMA": {
+                  "NDIBGPPKGJP": "Shake"
+                }
+              }
+            },
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornBySelf",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_TowerTrap_01_Confined"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilitySpecials": {
+        "AirDefenseTower_DamageExtra": 678,
+        "AirDefenseTower_FireInterval": 3
+      },
+      "abilityName": "SceneObj_Level_Property_Ani_Prop_MonsterChessPve_AirDefenseTower_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "AirDefenseTower_EffectHandler"
+        },
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "AirDefenseTower_FireHandler"
+        }
+      ],
+      "modifiers": {
+        "AirDefenseTower_EffectHandler": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "EffNode"
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVEArcherBuild_Appear"
+            },
+            {
+              "$type": "AttachModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "AirDefenseTower_EffectLoop"
+            }
+          ],
+          "minus_one": -1
+        },
+        "AirDefenseTower_EffectLoop": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 0.20000000298023224,
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "ShootLoopEffNode"
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVEArcherBuild_Loop"
+            }
+          ],
+          "minus_one": -1
+        },
+        "AirDefenseTower_FireHandler": {
+          "thinkInterval": "AirDefenseTower_FireInterval",
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "onThinkInterval": [
+            {
+              "$type": "PredicatedBySelectTarget",
+              "successActions": [
+                {
+                  "$type": "SetSelfAttackTarget",
+                  "canBeHandledOnRecover": true,
+                  "target": "Target",
+                  "actorIceSubHurtDelta": -1,
+                  "doOffStage": false
+                },
+                {
+                  "$type": "AttachModifier",
+                  "canBeHandledOnRecover": true,
+                  "actorIceSubHurtDelta": -1,
+                  "doOffStage": false,
+                  "modifierName": "AirDefenseTower_FireReady"
+                }
+              ],
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "LGHCGDIEKGC": {
+                "$type": "SelectTargetsByShape",
+                "shapeName": "CircleR30",
+                "NLNIBNNOOCK": {
+                  "APKLAIJMEIL": {
+                    "HHNLJKNBKPP": 180
+                  },
+                  "value": 10,
+                  "direction": {
+                    "maxAngle": 180
+                  },
+                  "onGroundRaycastUpDist": 2
+                },
+                "sizeRatio": 1,
+                "campTargetType": "Enemy",
+                "topLimit": 1
+              },
+              "doOffStage": false,
+              "OCOINGEHHDN": [
+                {
+                  "$type": "ByEntityTypes",
+                  "target": "Target",
+                  "entityTypes": [
+                    "Monster",
+                    "Partner"
+                  ],
+                  "value": -1
+                }
+              ]
+            }
+          ],
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "AirDefenseTower_FireReady": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 0.800000011920929,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "ApplyDamage"
+            }
+          ],
+          "minus_one": -1
+        },
+        "AirDefenseTower_FireReady_Fire": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 0.4000000059604645,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "attachPointTargetType": "Self",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "$type": "ConfigDirectionByLookAtEntity",
+                  "maxAngle": 180,
+                  "namedTransform": "RootNode",
+                  "useCorrectDir": true
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "ShootNode"
+              },
+              "effectTempleteID": -1,
+              "target": "SelfAttackTarget",
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVEArcherBuild_TakeEffect_02"
+            },
+            {
+              "$type": "DamageByAttackValue",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "target": "SelfAttackTarget",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "attackInfo": {
+                "attenuationGroup": "default",
+                "HBOOKFMCODC": {
+                  "BPIJOAMNKIH": {
+                    "value": 1,
+                    "GGOHGMFHHEC": true
+                  },
+                  "onHitEffectName": "default"
+                },
+                "hitPattern": {
+                  "BPIJOAMNKIH": {
+                    "value": 1,
+                    "GGOHGMFHHEC": true
+                  },
+                  "hitImpulseType": "LV1",
+                  "hitHaltTimeScale": 0.05000000074505806,
+                  "onHitEffectName": "default"
+                },
+                "attackProperty": {
+                  "damageExtra": "AirDefenseTower_DamageExtra",
+                  "enBreak": 30,
+                  "attackType": "Default",
+                  "elementRank": 1
+                },
+                "cameraShake": {
+                  "extension": {
+                    "baseCycle": 0.11999999731779099,
+                    "baseOnCamera": true,
+                    "cycleDamping": 0.11999999731779099,
+                    "rangeAttenuation": 0.5
+                  },
+                  "shakeDistance": 20
+                },
+                "INKGMIHAPMA": {
+                  "NDIBGPPKGJP": "Shake"
+                }
+              }
+            }
+          ],
+          "minus_one": -1
+        },
+        "ApplyDamage": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 0.20000000298023224,
+          "IAKPBCLBNKF": -1,
+          "MMEPDPBJHMB": [
+            {
+              "$type": "ApplyModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "AirDefenseTower_FireReady_Fire"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "onFieldEnter": [
+        {
+          "$type": "DIECJHJAMLF",
+          "successActions": [
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "EffectNode"
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVETeleportFloor_TakeEffect"
+            },
+            {
+              "$type": "ApplyModifier",
+              "canBeHandledOnRecover": true,
+              "target": "Target",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "TeleportPlate_ForceBlink"
+            },
+            {
+              "$type": "RemoveModifier",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "TeleportPlate_EffectHandler"
+            },
+            {
+              "$type": "SetGlobalValue",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_HasTriggered",
+              "doOffStage": false,
+              "value": 1
+            }
+          ],
+          "canBeHandledOnRecover": true,
+          "target": "Target",
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "MKAKLFHKJHI": [
+            {
+              "$type": "ByEntityTypes",
+              "target": "Target",
+              "entityTypes": [
+                "Monster",
+                "Partner"
+              ],
+              "value": -1
+            },
+            {
+              "$type": "ByTargetGlobalValue",
+              "key": "GV_HasTriggered"
+            }
+          ]
+        }
+      ],
+      "abilityName": "SceneObj_Level_Property_Ani_Prop_MonsterChessPve_TeleportPlate_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "TeleportPlate_BlinkHandler"
+        },
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "TeleportPlate_EffectHandler"
+        }
+      ],
+      "modifiers": {
+        "TeleportPlate_BlinkHandler": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "SetGlobalValueV2",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "key": "GV_HasTriggered",
+              "doOffStage": false
+            },
+            {
+              "$type": "SetGlobalPos",
+              "setTarget": true,
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "attachPointTargetType": "Self",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "RootNode",
+                "offset": {
+                  "z": 9
+                }
+              },
+              "actorIceSubHurtDelta": -1,
+              "key": "POS_MonsterChessPve_BlinkPos",
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1
+        },
+        "TeleportPlate_EffectHandler": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "EffectNode"
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVETeleportFloor"
+            }
+          ],
+          "minus_one": -1
+        },
+        "TeleportPlate_ForceBlink": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "duration": 0.6000000238418579,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "CopyGlobalPos",
+              "srcTarget": "Caster",
+              "canBeHandledOnRecover": true,
+              "srcKey": "POS_MonsterChessPve_BlinkPos",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "dstKey": "POS_MonsterChessPve_BlinkPos"
+            },
+            {
+              "$type": "TriggerAbility",
+              "canBeHandledOnRecover": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "target": "Other",
+              "abilityName": "Ability_MonsterChessPve_Common"
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "onKill": [
+        {
+          "$type": "FireEffect",
+          "canBeHandledOnRecover": true,
+          "born": {
+            "APKLAIJMEIL": {
+              "HHNLJKNBKPP": 180
+            },
+            "value": 10,
+            "direction": {
+              "maxAngle": 180
+            },
+            "onGroundRaycastUpDist": 2
+          },
+          "effectTempleteID": -1,
+          "actorIceSubHurtDelta": -1,
+          "scale": 1,
+          "doOffStage": false,
+          "effectPattern": "Eff_SceneObj_AMCPVECoreBuild_Die"
+        },
+        {
+          "$type": "PredicatedBySelectTarget",
+          "successActions": [
+            {
+              "$type": "ApplyModifier",
+              "canBeHandledOnRecover": true,
+              "target": "Target",
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "modifierName": "DefenseCore_DeathDebuff"
+            }
+          ],
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "LGHCGDIEKGC": {
+            "$type": "SelectTargetsByShape",
+            "shapeName": "CircleR450",
+            "NLNIBNNOOCK": {
+              "APKLAIJMEIL": {
+                "HHNLJKNBKPP": 180
+              },
+              "value": 10,
+              "direction": {
+                "maxAngle": 180
+              },
+              "onGroundRaycastUpDist": 2
+            },
+            "sizeRatio": 1,
+            "campTargetType": "SelfCamp",
+            "topLimit": 50
+          },
+          "doOffStage": false,
+          "OCOINGEHHDN": [
+            {
+              "$type": "ByEntityTypes",
+              "target": "Target",
+              "entityTypes": [
+                "Monster",
+                "Partner"
+              ],
+              "value": -1
+            }
+          ]
+        }
+      ],
+      "abilitySpecials": {
+        "DefenseCore_DamageExtra": 100
+      },
+      "abilityName": "SceneObj_Level_Property_Ani_Prop_MonsterChessPve_DefenseCore_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "AttachModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "DefenseCore_EffectHandler"
+        }
+      ],
+      "modifiers": {
+        "DefenseCore_DeathDebuff": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "EJHAOEKMEMN",
+              "canBeHandledOnRecover": true,
+              "CHOJHOONGNM": -10,
+              "CIJMCFFOKGO": true,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            },
+            {
+              "$type": "DamageByAttackValue",
+              "canBeHandledOnRecover": true,
+              "attacker": "Self",
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false,
+              "attackInfo": {
+                "attenuationGroup": "default",
+                "HBOOKFMCODC": {
+                  "BPIJOAMNKIH": {
+                    "value": 1,
+                    "GGOHGMFHHEC": true
+                  },
+                  "onHitEffectName": "default"
+                },
+                "hitPattern": {
+                  "BPIJOAMNKIH": {
+                    "value": 1,
+                    "GGOHGMFHHEC": true
+                  },
+                  "hitImpulseType": "LV1",
+                  "hitHaltTimeScale": 0.05000000074505806,
+                  "onHitEffectName": "default"
+                },
+                "attackProperty": {
+                  "damageExtra": "DefenseCore_DamageExtra",
+                  "enBreak": 30,
+                  "attackType": "Default",
+                  "elementRank": 1
+                },
+                "cameraShake": {
+                  "extension": {
+                    "baseCycle": 0.11999999731779099,
+                    "baseOnCamera": true,
+                    "cycleDamping": 0.11999999731779099,
+                    "rangeAttenuation": 0.5
+                  },
+                  "shakeDistance": 20
+                },
+                "INKGMIHAPMA": {
+                  "NDIBGPPKGJP": "Shake"
+                }
+              }
+            }
+          ],
+          "minus_one": -1,
+          "stacking": "Multiple"
+        },
+        "DefenseCore_EffectHandler": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVECoreBuild_Appear"
+            },
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVECoreBuild_Loop"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilityName": "SceneObj_Level_Property_Ani_Prop_MonsterChessPve_EnhanceFloor_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "FireEffect",
+          "canBeHandledOnRecover": true,
+          "born": {
+            "APKLAIJMEIL": {
+              "HHNLJKNBKPP": 180
+            },
+            "value": 10,
+            "direction": {
+              "maxAngle": 180
+            },
+            "onGroundRaycastUpDist": 2
+          },
+          "effectTempleteID": -1,
+          "actorIceSubHurtDelta": -1,
+          "scale": 1,
+          "doOffStage": false,
+          "effectPattern": "Eff_SceneObj_AMCPVEPowerupFloor_Appear"
+        }
+      ]
+    }
+  },
+  {
+    "Default": {
+      "onKill": [
+        {
+          "$type": "FireEffect",
+          "canBeHandledOnRecover": true,
+          "born": {
+            "APKLAIJMEIL": {
+              "HHNLJKNBKPP": 180
+            },
+            "value": 10,
+            "direction": {
+              "maxAngle": 180
+            },
+            "onGroundRaycastUpDist": 2
+          },
+          "effectTempleteID": -1,
+          "actorIceSubHurtDelta": -1,
+          "scale": 1,
+          "doOffStage": false,
+          "effectPattern": "Eff_SceneObj_AMCPVESummonBuild_Die"
+        }
+      ],
+      "abilityName": "SceneObj_Level_Property_Ani_Prop_MonsterChessPve_HiliTower_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "HiliTower_EffectHandler"
+        }
+      ],
+      "modifiers": {
+        "HiliTower_EffectHandler": {
+          "modifierMixins": [
+            {
+              "$type": "DoActionOnGlobalValueChangeMixin",
+              "globalValueKey": "SGV_MonsterChessPve_HiliTower_Summon",
+              "actorIceSubHurtDelta": -1,
+              "actions": [
+                {
+                  "$type": "FireEffect",
+                  "canBeHandledOnRecover": true,
+                  "born": {
+                    "$type": "ConfigBornByAttachPoint",
+                    "APKLAIJMEIL": {
+                      "HHNLJKNBKPP": 180
+                    },
+                    "value": 10,
+                    "direction": {
+                      "maxAngle": 180
+                    },
+                    "useRotation": true,
+                    "onGroundRaycastUpDist": 2,
+                    "attachPointName": "EffNode"
+                  },
+                  "effectTempleteID": -1,
+                  "actorIceSubHurtDelta": -1,
+                  "scale": 1,
+                  "doOffStage": false,
+                  "effectPattern": "Eff_SceneObj_AMCPVESummonBuild_TakeEffect"
+                }
+              ]
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "EffNode"
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVESummonBuild_Appear"
+            },
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "EffNode"
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVESummonBuild_Loop"
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "onKill": [
+        {
+          "$type": "FireEffect",
+          "canBeHandledOnRecover": true,
+          "born": {
+            "APKLAIJMEIL": {
+              "HHNLJKNBKPP": 180
+            },
+            "value": 10,
+            "direction": {
+              "maxAngle": 180
+            },
+            "onGroundRaycastUpDist": 2
+          },
+          "effectTempleteID": -1,
+          "actorIceSubHurtDelta": -1,
+          "scale": 1,
+          "doOffStage": false,
+          "effectPattern": "Eff_SceneObj_AMCPVECoinBuild_Die"
+        }
+      ],
+      "abilityName": "SceneObj_Level_Property_Ani_Prop_MonsterChessPve_CostGenerator_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "ApplyModifier",
+          "canBeHandledOnRecover": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false,
+          "modifierName": "CostGenerator_EffectHandler"
+        }
+      ],
+      "modifiers": {
+        "ActiveState": {
+          "modifierMixins": [
+            {
+              "$type": "ShaderStateMachineSwitchMixin",
+              "value": 1,
+              "HIJJCMPHDLA": true,
+              "MGLMGICCHHK": "Default",
+              "actorIceSubHurtDelta": -1,
+              "LPMBCOFEEFM": -1
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "$type": "ConfigBornByAttachPoint",
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "useRotation": true,
+                "onGroundRaycastUpDist": 2,
+                "attachPointName": "EffNode"
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVECoinBuild_TakeEffect"
+            }
+          ],
+          "minus_one": -1
+        },
+        "CostGenerator_EffectHandler": {
+          "modifierMixins": [
+            {
+              "$type": "AttachModifierToGlobalValueMixin",
+              "removeAppliedModifier": true,
+              "BHOPIMCBHNH": true,
+              "DMMGGANFIBI": true,
+              "globalValueKey": "SGV_MonsterChessPve_CostGenerator_Trigger",
+              "actorIceSubHurtDelta": -1,
+              "modifierNameSteps": [
+                "DefaultState",
+                "ActiveState"
+              ],
+              "valueSteps": [
+                -0.5,
+                0.5,
+                1.5
+              ],
+              "MCKDGMIPCGB": true,
+              "MHDNFIFFBLJ": true
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "FireEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVECoinBuild_Appear"
+            },
+            {
+              "$type": "AttachEffect",
+              "canBeHandledOnRecover": true,
+              "born": {
+                "APKLAIJMEIL": {
+                  "HHNLJKNBKPP": 180
+                },
+                "value": 10,
+                "direction": {
+                  "maxAngle": 180
+                },
+                "onGroundRaycastUpDist": 2
+              },
+              "effectTempleteID": -1,
+              "actorIceSubHurtDelta": -1,
+              "scale": 1,
+              "doOffStage": false,
+              "effectPattern": "Eff_SceneObj_AMCPVECoinBuild_Loop"
+            }
+          ],
+          "minus_one": -1
+        },
+        "DefaultState": {
+          "modifierMixins": [
+            {
+              "$type": "ShaderStateMachineSwitchMixin",
+              "value": 1,
+              "HIJJCMPHDLA": true,
+              "GBNJGIDPFPK": 1,
+              "MGLMGICCHHK": "Default",
+              "actorIceSubHurtDelta": -1,
+              "LPMBCOFEEFM": -1
+            }
+          ],
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        }
+      }
+    }
+  },
+  {
+    "Default": {
+      "abilityName": "SceneObj_Area_Common_Property_Ani_Prop_AMCPVEStandTable_01",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "onAdded": [
+        {
+          "$type": "EnableGadgetIntee",
+          "canBeHandledOnRecover": true,
+          "enable": true,
+          "actorIceSubHurtDelta": -1,
+          "doOffStage": false
+        }
+      ]
+    }
+  }
+]

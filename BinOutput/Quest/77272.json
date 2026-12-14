@@ -1,0 +1,204 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "luaPath": "Actor/Quest/WQ77272",
+  "type": "WQ",
+  "talks": [
+    {
+      "forceNpcNotDestroy": true,
+      "AIMKIDNGCFN": true,
+      "initDialog": 772720501,
+      "beginWay": "TALK_BEGIN_AUTO",
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77272,
+      "assetIndex": "1732292888968016699",
+      "priority": 5,
+      "npcId": [
+        3686
+      ],
+      "finishExec": [
+        {
+          "type": "TALK_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7727201",
+            "1"
+          ]
+        }
+      ],
+      "id": 7727205,
+      "beginCond": [
+        {
+          "param": [
+            "7727202",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        },
+        {
+          "param": [
+            "7727201"
+          ],
+          "type": "QUEST_COND_ITEM_GIVING_ACTIVED"
+        },
+        {
+          "param": [
+            "7727201",
+            "0"
+          ],
+          "type": "QUEST_COND_QUEST_GLOBAL_VAR_EQUAL"
+        }
+      ]
+    },
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 772720601,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77272,
+      "assetIndex": "12314564363204853321",
+      "priority": 5,
+      "npcId": [
+        3686
+      ],
+      "id": 7727206,
+      "beginCond": [
+        {
+          "param": [
+            "7727202",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        },
+        {
+          "param": [
+            "7727201"
+          ],
+          "type": "QUEST_COND_ITEM_GIVING_ACTIVED"
+        },
+        {
+          "param": [
+            "7727201",
+            "1"
+          ],
+          "type": "QUEST_COND_QUEST_GLOBAL_VAR_EQUAL"
+        }
+      ]
+    },
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 772720701,
+      "performCfg": "QuestDialogue/WQ/Snezhnaya_77272/Q7727207",
+      "beginWay": "TALK_BEGIN_AUTO",
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_HOST",
+      "questId": 77272,
+      "assetIndex": "7912959207187638808",
+      "priority": 5,
+      "npcId": [
+        3686
+      ],
+      "param": [
+        "[3_19555:8960.424,203.778,3443.701,0.000,166.518,0.000]",
+        "[3_20142:8961.028,203.778,3441.380,0.000,347.000,0.000]"
+      ],
+      "id": 7727207,
+      "beginCond": [
+        {
+          "param": [
+            "7727203",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "titleTextMapHash": 218003175,
+  "descTextMapHash": 1992659918,
+  "id": 77272,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7727201,
+      "finishCond": [
+        {
+          "param_str": "Q7727201",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77272,
+      "descTextMapHash": 4009424724
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7727202,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7727201,
+            0
+          ]
+        }
+      ],
+      "mainId": 77272,
+      "descTextMapHash": 2009351924
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7727203,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7727207,
+            0
+          ]
+        }
+      ],
+      "mainId": 77272,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133719035,2"
+          ]
+        }
+      ],
+      "descTextMapHash": 3089160756,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7727205,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7727201,
+            0
+          ]
+        }
+      ],
+      "mainId": 77272,
+      "descTextMapHash": 3400914756
+    }
+  ]
+}

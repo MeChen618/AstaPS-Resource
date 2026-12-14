@@ -1,0 +1,67 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "activeMode": "PLAY_MODE_SINGLE",
+  "luaPath": "Actor/Quest/WQ77328",
+  "type": "WQ",
+  "talks": [
+    {
+      "initDialog": 773281101,
+      "performCfg": "QuestDialogue/WQ/Snezhnaya_77328/Q7732811",
+      "DICABALHEEN": true,
+      "activeMode": "PLAY_MODE_SINGLE",
+      "questId": 77328,
+      "assetIndex": "7569874629272403397",
+      "priority": 5,
+      "npcId": [
+        3630
+      ],
+      "param": [
+        "[3_20201:10017.370,-311.662,4425.583,0.000,161.062,0.000]",
+        "[3_20202:10018.260,-311.642,4423.004,0.000,343.204,0.000]"
+      ],
+      "id": 7732811,
+      "beginCond": [
+        {
+          "param": [
+            "7732801",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "showRedPoint": true,
+  "IMGDIONBDMG": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY",
+  "titleTextMapHash": 2095499175,
+  "descTextMapHash": 3323768510,
+  "id": 77328,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7732801,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7732811,
+            0
+          ]
+        }
+      ],
+      "mainId": 77328,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133721079"
+          ]
+        }
+      ],
+      "descTextMapHash": 2576162748
+    }
+  ]
+}

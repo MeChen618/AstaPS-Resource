@@ -1,0 +1,101 @@
+{
+  "activeMode": "PLAY_MODE_SINGLE",
+  "luaPath": "Actor/Quest/WQ70136",
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "talks": [
+    {
+      "AIMKIDNGCFN": true,
+      "initDialog": 701360101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "DICABALHEEN": true,
+      "heroTalk": "TALK_HERO_MAIN",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "questId": 70136,
+      "assetIndex": "8533527002541506181",
+      "priority": 5,
+      "id": 7013601,
+      "beginCond": [
+        {
+          "param": [
+            "7013601",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ]
+    }
+  ],
+  "HMJOIJHMGJD": true,
+  "showRedPoint": true,
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 3708861231,
+  "descTextMapHash": 3183745726,
+  "id": 70136,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 20374,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20374_65:-1939.322,149.582,9479.969,0.000,275.809,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 1,
+      "guideHint": {
+        "type": "QUEST_GUIDE_HINT_QUEST_HOLYSOIL"
+      },
+      "subId": 7013601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7013601,
+            0
+          ]
+        }
+      ],
+      "mainId": 70136,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7013601",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_CHANGE_MAP_AREA_STATE",
+          "param": [
+            "153",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ENABLE_HOLY_SOIL_MAP_REGION",
+          "param": [
+            "1013"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ENABLE_HOLY_SOIL_MAP_REGION",
+          "param": [
+            "1015"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ENABLE_HOLY_SOIL_MAP_REGION",
+          "param": [
+            "1016"
+          ]
+        }
+      ],
+      "descTextMapHash": 1373403852,
+      "finishParent": true
+    }
+  ]
+}
